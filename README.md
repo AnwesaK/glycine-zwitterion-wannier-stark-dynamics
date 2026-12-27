@@ -131,7 +131,7 @@ If you use the codes, processed correlation datasets, or raw trajectories from t
   title     = {Ab Initio CPMD Trajectories, Maximally Localized Wannier Function Centers, and GFN2-xTB Droplet Trajectories for Aqueous Zwitterionic Glycine},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.XXXXXXX},
+  doi       = {10.5281/zenodo.25681374},
   url       = {https://doi.org}
 }
 ```
