@@ -1,7 +1,8 @@
 # Electrostatic Locking versus Hydrophobic Pauli Decoupling: *Ab Initio* Wannier Stark Fields and Vibrational Spectral Diffusion in Aqueous Zwitterionic Glycine
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25681374-blue.svg)](https://doi.org/10.5281/zenodo.25681374)
+[![Software DOI](https://img.shields.io/badge/Software%20DOI-<NEW_SOFTWARE_DOI>-blue.svg)](https://doi.org/<NEW_SOFTWARE_DOI>)
+[![Dataset DOI](https://img.shields.io/badge/Dataset%20DOI-10.5281%2Fzenodo.25687612-teal.svg)](https://doi.org/10.5281/zenodo.25687612)
 
 Fortran and Python analysis codes, quantum-chemical inputs/outputs, processed time-correlation datasets, and figure-generation scripts accompanying the manuscript:
 
