@@ -1,0 +1,238 @@
+#! /bin/sh
+NODE=1
+NPROC=40
+JOB=`basename $0`
+CURDIR=`'pwd'`
+module purge
+module load adf/adf2017.110
+
+cat > $JOB.sub  << EOF_ALL
+#!/bin/bash
+#SBATCH --nodes=$NODE --tasks-per-node=$NPROC
+#SBATCH --output $CURDIR/$JOB.out.%j
+#SBATCH --error $CURDIR/$JOB.err.%j
+#SBATCH --job-name=$JOB
+#SBATCH --mail-user anwesak@lanl.gov
+############################################################################
+# Print out some information for refund purposes
+############################################################################
+
+module purge
+module load adf/adf2017.110
+
+
+###############################################################################
+# Create and copy the executables to a temporary directory on each host
+###############################################################################
+cd $SCM_TMPDIR
+############################################################################
+############################################################################
+# Start the ADF calculation on the molecule
+# ==============================
+# The Molecule
+# ==============================
+
+"$ADFBIN/adf" -n $NPROC <<eor
+TITLE zgly
+
+ATOMS
+1 C       0.705410180000       0.310707770000      -0.275793170000     R=2.00
+2 C      -0.375265320000      -0.686186570000       0.054345680000     R=2.00
+3 O       2.018014600000      -0.076351930000      -0.213112000000     R=1.72
+4 O       0.432480170000       1.456841420000      -0.598034170000     R=1.72
+5 N      -1.716630310000      -0.111453450000      -0.064571600000     R=1.83
+6 H      -0.219823990000      -1.050188730000       1.093338550000     R=1.30
+7 H      -0.282676060000      -1.554197620000      -0.634241520000     R=1.30
+8 H      -1.885098220000       0.210523480000      -1.045593960000     R=1.30
+9 H      -2.423248930000      -0.844176630000       0.174433390000     R=1.30
+10 H      -1.825630450000       0.689573940000       0.599425000000     R=1.30
+END
+
+GUIBONDS
+1 2 1 1
+2 4 1 2
+3 3 1 1
+4 2 5 1
+5 6 2 1.0
+6 7 2 1.0
+7 8 5 1.0
+8 9 5 1.0
+9 10 5 1.0
+END
+
+SOLVATION
+    Surf Delley
+    Div  ndiv=4
+    Solvent name=CRS cav0=0.0 cav1=0.0
+    Charged method=CONJ conv=1.00E-06 iter=300 corr
+    C-Mat EXACT
+    SCF VAR ALL 
+    CSMRSP
+END
+
+BASIS
+type TZP
+core Small
+createoutput None
+END
+
+XC
+GGA Becke Perdew
+END
+
+RELATIVISTIC Scalar ZORA
+
+
+
+GEOMETRY
+    branch New
+    iterations 100
+END
+
+SCF
+iterations 50
+mixing 0.2
+diis 
+END
+
+BeckeGrid
+    Quality Good
+End
+
+
+ZlmFit
+    Quality Normal
+End
+
+ALLPOINTS
+NOPRINT LOGFILE
+
+eor
+
+# =====
+# COSKF
+# =====
+
+rm -f COSKF
+"$ADFBIN/cpkf" TAPE21 COSKF COSMO
+
+
+
+
+
+
+
+
+mv TAPE21 GASPHASE.t21
+
+
+# COSMO-RS Solvent calculation
+
+# ==============================
+# The Molecule
+# ==============================
+
+"$ADFBIN/adf" -n $NPROC <<eor
+TITLE zgly
+
+ATOMS
+1 C       0.705410180000       0.310707770000      -0.275793170000     R=2.00
+2 C      -0.375265320000      -0.686186570000       0.054345680000     R=2.00
+3 O       2.018014600000      -0.076351930000      -0.213112000000     R=1.72
+4 O       0.432480170000       1.456841420000      -0.598034170000     R=1.72
+5 N      -1.716630310000      -0.111453450000      -0.064571600000     R=1.83
+6 H      -0.219823990000      -1.050188730000       1.093338550000     R=1.30
+7 H      -0.282676060000      -1.554197620000      -0.634241520000     R=1.30
+8 H      -1.885098220000       0.210523480000      -1.045593960000     R=1.30
+9 H      -2.423248930000      -0.844176630000       0.174433390000     R=1.30
+10 H      -1.825630450000       0.689573940000       0.599425000000     R=1.30
+END
+
+GUIBONDS
+1 2 1 1
+2 4 1 2
+3 3 1 1
+4 2 5 1
+5 6 2 1.0
+6 7 2 1.0
+7 8 5 1.0
+8 9 5 1.0
+9 10 5 1.0
+END
+
+SOLVATION
+    Surf Delley
+    Div  ndiv=4
+    Solvent name=CRS cav0=0.0 cav1=0.0
+    Charged method=CONJ conv=1.00E-06 iter=300 corr
+    C-Mat EXACT
+    SCF VAR ALL 
+    CSMRSP
+END
+
+BASIS
+type TZP
+core Small
+createoutput None
+END
+
+XC
+GGA Becke Perdew
+END
+
+RELATIVISTIC Scalar ZORA
+
+
+
+RESTART GASPHASE.t21
+
+SCF
+iterations 50
+mixing 0.2
+diis 
+END
+
+BeckeGrid
+    Quality Good
+End
+
+
+ZlmFit
+    Quality Normal
+End
+
+ALLPOINTS
+NOPRINT LOGFILE
+
+eor
+
+# =====
+# COSKF
+# =====
+
+rm -f COSKF
+"$ADFBIN/cpkf" TAPE21 COSKF COSMO
+
+
+cp  \$SCM_TMPDIR/TAPE21*  $CURDIR/$JOB.t21
+cp  \$SCM_TMPDIR/logfile  $CURDIR/$JOB.logfile
+
+############################################################################
+
+#rm \$SCM_TMPDIR/[A-Z]* \$SCM_TMPDIR/logfile*
+
+#############################################################################
+# End of the job script
+############################################################################
+
+EOF_ALL
+
+if [[ -a $JOB.out ]]; then
+ echo "$JOB.out exists."
+ echo "It is now renamed to $JOB.out_1"
+ cat  < $JOB.out >> $JOB.out_1
+ rm $JOB.out $JOB.err
+fi
+
+module load slurm/gcc/openmpi-3.1.0
+sbatch $JOB.sub

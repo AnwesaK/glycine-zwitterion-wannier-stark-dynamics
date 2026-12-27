@@ -1,0 +1,4269 @@
+
+
+ Parallel Execution: Process Information
+ ==============================================================================
+ Rank   Node Name                              NodeID   MyNodeRank  NodeMaster
+    0   chiral-7                                  0          0          0
+    1   chiral-7                                  0          1         -1
+    2   chiral-7                                  0          2         -1
+    3   chiral-7                                  0          3         -1
+    4   chiral-7                                  0          4         -1
+    5   chiral-7                                  0          5         -1
+    6   chiral-7                                  0          6         -1
+    7   chiral-7                                  0          7         -1
+    8   chiral-7                                  0          8         -1
+    9   chiral-7                                  0          9         -1
+   10   chiral-7                                  0         10         -1
+   11   chiral-7                                  0         11         -1
+   12   chiral-7                                  0         12         -1
+   13   chiral-7                                  0         13         -1
+   14   chiral-7                                  0         14         -1
+   15   chiral-7                                  0         15         -1
+   16   chiral-7                                  0         16         -1
+   17   chiral-7                                  0         17         -1
+   18   chiral-7                                  0         18         -1
+   19   chiral-7                                  0         19         -1
+   20   chiral-7                                  0         20         -1
+   21   chiral-7                                  0         21         -1
+   22   chiral-7                                  0         22         -1
+   23   chiral-7                                  0         23         -1
+   24   chiral-7                                  0         24         -1
+   25   chiral-7                                  0         25         -1
+   26   chiral-7                                  0         26         -1
+   27   chiral-7                                  0         27         -1
+   28   chiral-7                                  0         28         -1
+   29   chiral-7                                  0         29         -1
+   30   chiral-7                                  0         30         -1
+   31   chiral-7                                  0         31         -1
+   32   chiral-7                                  0         32         -1
+   33   chiral-7                                  0         33         -1
+   34   chiral-7                                  0         34         -1
+   35   chiral-7                                  0         35         -1
+   36   chiral-7                                  0         36         -1
+   37   chiral-7                                  0         37         -1
+   38   chiral-7                                  0         38         -1
+   39   chiral-7                                  0         39         -1
+ ==============================================================================
+
+
+May use up to 61424MB of RAM as shared memory on node 0
+
+TITLE water
+
+ATOMS
+1 O       0.032652680000       0.219333380000       0.000000000000     R=1.72
+2 H      -0.755733080000      -0.379898640000       0.000000000000     R=1.30
+3 H       0.810300920000      -0.393768850000       0.000000000000     R=1.30
+END
+
+GUIBONDS
+1 2 1 1.0
+2 3 1 1.0
+END
+
+SOLVATION
+    Surf Delley
+    Div  ndiv=4
+    Solvent name=CRS cav0=0.0 cav1=0.0
+    Charged method=CONJ conv=1.0E-06 iter=300 corr
+    C-Mat EXACT
+    SCF VAR ALL
+    CSMRSP
+END
+
+XC
+GGA Becke Perdew
+END
+
+RELATIVISTIC Scalar ZORA
+
+GEOMETRY
+    branch New
+    iterations 100
+END
+
+SCF
+iterations 50
+mixing 0.2
+diis
+END
+
+BeckeGrid
+    Quality Good
+End
+
+ZlmFit
+    Quality Normal
+End
+
+ALLPOINTS
+NOPRINT LOGFILE
+
+Fragments
+H t21.H
+O t21.O
+End
+end input
+
+ *******************************************************************************
+ *                                                                             *
+ *  -------------------------------------                                      *
+ *   Amsterdam Density Functional  (ADF)         2017                          *
+ *  -------------------------------------                                      *
+ *                                               r62318 2017-11-16             *
+ *                                                                             *
+ *                                                                             *
+ *                              =================                              *
+ *                              |               |                              *
+ *                              |     A D F     |                              *
+ *                              |               |                              *
+ *                              =================                              *
+ *                                                                             *
+ *                                                                             *
+ *   Online information and documentation:  https://www.scm.com/support/       *
+ *   E-mail:  support@scm.com   info@scm.com                                   *
+ *                                                                             *
+ *   Scientific publications using ADF results must be properly referenced     *
+ *   See the User Manuals (or the web site) for recommended citations          *
+ *   The terms and conditions of the End User License Agreement apply to       *
+ *   the use of ADF, https://www.scm.com/license-terms/                        *
+ *                                                                             *
+ ***********************  x86_64_linux_intel / openmpi  ************************
+ 
+ Licensed to: Dr. Enrique Batista / Los Alamos National Lab (LANL) / Los Alamos / NM / USA
+ SCM User ID: u11537
+  
+ ADF 2017  RunTime: Mar18-2019 15:51:38  Nodes: 1  Procs: 40
+
+ Temporary files are created in /scratch/anwesak/kid_0.QZ9OJn
+
+
+Communication costs MPI_COMM_WORLD:      4.838 usec per message,   0.0640 usec per 8-byte item
+Communication costs for intra-node:      4.918 usec per message,   0.0640 usec per 8-byte item
+
+ water
+
+
+
+ ===========================
+ A T T A C H E D   F I L E S
+ ===========================
+  
+
+
+
+ ===============================
+ M O D E L   P A R A M E T E R S
+ ===============================
+  
+ DENSITY FUNCTIONAL POTENTIAL (scf)
+    LDA:                               VWN                                      
+    Gradient Corrections:              Becke88 Perdew86                        == Not Default ==
+
+ SPIN  (restricted / unrestr.)
+    Molecule:                          Restricted                               
+    Fragments:                         Restricted                               
+
+ OTHER ASPECTS
+    Relativistic Corrections:          scalar (ZORA,MAPA)                      == Not Default ==
+
+    Nuclear Charge Density Model:      Point Charge Nuclei                      
+    Core Treatment:                    Frozen Orbital(s)                        
+
+    Hyperfine or Zeeman Interaction:   ---                                      
+
+ SOLVATION
+-------------------------------------------
+
+  The Delley construction of COSMO surface surface is calculated
+
+       Division Level for Surface Triangles (NDIV)                  4
+       Final Division Level for Triangles (NFDIV)                   1
+       Radius of the Solvent (RSOL)                           1.30000 angstr
+  Dielectric Constant (EPSL)                                 -1.00000
+
+       COSMO equation is solved iteratively-               conjugate-gradient
+
+       Maximun of Iterations for Charges (NCIX)                   300
+       Criterion for Charge convergence (CCNV)                1.0E-06
+
+  Correction for outlying charge applied
+
+  COSMO charges included variationally in SCF
+
+       COSMO included at every SCF cycle
+
+  Geometry-dependent empirical factor                         0.00000
+
+  C-Matrix calculated in cspmtx
+
+  In cspmtx, C-Matrix calculated using exact density
+
+-------------------------------------------
+
+
+
+ Fragment File(s)
+ ----------------
+ O:
+         file : t21.O
+         jobid: ADF 2017  RunTime: Mar18-2019 15:51:37  Nodes: 1  Procs: 1
+         title: Oxygen (TZP, 1s frozen)
+ H:
+         file : t21.H
+         jobid: ADF 2017  RunTime: Mar18-2019 15:51:36  Nodes: 1  Procs: 1
+         title: Hydrogen (TZP)
+
+
+
+                                   *********************************************
+                                   *  R U N   T Y P E : GEOMETRY OPTIMIZATION  *
+                                   *********************************************
+  
+
+
+
+ ===============
+ G E O M E T R Y  ***  Planar Molecule  ***
+ ===============
+  
+
+ ATOMS
+ =====                            X Y Z                    CHARGE                     RADIUS
+                                (Angstrom)             Nucl     +Core       At.Mass (Angstrom)
+                       --------------------------    ----------------       ------- ----------
+    1  O               0.0000    0.0000   -0.2196      8.00      6.00       15.9949    1.7200
+    2  H               0.0000    0.7830    0.3866      1.00      1.00        1.0078    1.3000
+    3  H               0.0000   -0.7830    0.3866      1.00      1.00        1.0078    1.3000
+
+
+ FRAGMENTS
+ =========                                     Atoms in this Fragment     Cart. coord.s (Angstrom)
+                                               -------------------------------------------------------
+    1  O                                                 1  O            0.0000    0.0000   -0.2196
+    2  H                                                 2  H            0.0000    0.7830    0.3866
+    3  H                                                 3  H            0.0000   -0.7830    0.3866
+
+
+ Interatomic Distance Matrix (Angstrom)
+ --------------------------------------
+
+   1)     0.000
+   2)     0.990   0.000
+   3)     0.990   1.566   0.000
+
+ Min. Distance =    0.9903
+ Max. Distance =    1.5661
+
+
+
+ =====================================
+ S Y M M E T R Y ,   E L E C T R O N S
+ =====================================
+  
+ Symmetry: C(2V)
+
+ Irreducible Representations, including subspecies
+ -------------------------------------------------
+ A1
+ A2
+ B1
+ B2
+
+
+ Configuration of Valence Electrons
+ ==================================
+ ( determined in the SCF procedure )
+
+ Total:   8
+
+ Net Charge: 0 (Nuclei minus Electrons)
+
+ Aufbau principle for MO occupations will be applied through SCF cycle no.      30
+ Thereafter, the program will assign electrons to MOs that are spatially
+ similar to the occupied MOs in a "reference" cycle ("KeepOrbitals").
+ The reference cycle is always the PREVIOUS cycle: it will evolve with
+ the SCF procedure.
+1
+ ***************************************************************************************************
+
+
+
+                                      ****************************************
+                                      *  B U I L D : (Fragments, Functions)  *
+                                      ****************************************
+  
+
+
+
+ =======
+ S F O s  ***  (Symmetrized Fragment Orbitals)  ***
+ =======
+  
+ SFOs are linear combinations of (valence) Fragment Orbitals (FOs), such that the SFOs transform as the
+ irreducible representations of the (molecular) symmetry group. Each SFO is therefore characterized by
+ an irrep of the molecule and by a few (or only one) generating FOs.
+ The SFOs constitute a symmetry-adapted basis for the Fock matrix. The MO eigenvector coefficients in
+ this basis provide a direct interpretation of the MOs in terms of Frontier Orbital Theory.
+
+ The SFOs are combined with auxiliary Core Functions (CFs) to ensure orthogonalization on the (frozen)
+ Core Orbitals (COs). The Core-orthogonalized SFOs (CSFOs) constitute the true Fock basis.
+
+ The FOs, and hence also the (C)SFOs are combinations of the elementary basis functions (BAS). The basis
+ functions that participate in the description of the SFOs depend on the irrep. The indices of the
+ involved functions are printed below for each irrep.
+ (The complete list of primitive basis functions is printed in another section)
+
+ Total nr. of (C)SFOs (summation over all irreps) :    29
+
+ NOTE: a (C)SFO that is defined as a combination of more than one FO is usually NOT normalized.
+
+
+
+                                       === A1 ===
+ Nr. of SFOs :   13
+ Cartesian basis functions that participate in this irrep (total number =    20) :
+      1     2     3     4     7    10    13    19    14    17
+     20    26    21    27    22    28    25    31    24    30
+
+    SFO  (index         Fragment          Generating    Expansion in Fragment Orbitals
+  indx  incl.CFs)   Occup   Orb.Energy   FragmentType  Coeff.   Orbital     on Fragment
+ --------------------------------------------------------------------------------------
+     1       2      2.000      -0.887 au  O             1.00      1 S               1
+                        (     -24.143 eV)
+     2       3       --         0.898 au  O             1.00      2 S               1
+                        (      24.446 eV)
+     3       4       --        29.623 au  O             1.00      3 S               1
+                        (     806.096 eV)
+     4       5      1.333      -0.338 au  O             1.00      1 P:z             1
+                        (      -9.205 eV)
+     5       6       --         0.354 au  O             1.00      2 P:z             1
+                        (       9.644 eV)
+     6       7       --         3.831 au  O             1.00      3 P:z             1
+                        (     104.234 eV)
+     7       8       --         1.061 au  O             1.00      1 D:z2            1
+                        (      28.863 eV)
+     8       9       --         1.061 au  O             1.00      1 D:x2-y2         1
+                        (      28.863 eV)
+     9      10      1.000      -0.244 au  H             0.71      1 S               2
+                        (      -6.626 eV)               0.71      1 S               3
+    10      11       --         0.093 au  H             0.71      2 S               2
+                        (       2.536 eV)               0.71      2 S               3
+    11      12       --         1.515 au  H             0.71      3 S               2
+                        (      41.232 eV)               0.71      3 S               3
+    12      13       --         0.400 au  H             0.71      1 P:y             2
+                        (      10.872 eV)              -0.71      1 P:y             3
+    13      14       --         0.400 au  H             0.71      1 P:z             2
+                        (      10.872 eV)               0.71      1 P:z             3
+
+
+
+                                       === A2 ===
+ Nr. of SFOs :    2
+ Cartesian basis functions that participate in this irrep (total number =     3) :
+     15    23    29
+
+    SFO  (index         Fragment          Generating    Expansion in Fragment Orbitals
+  indx  incl.CFs)   Occup   Orb.Energy   FragmentType  Coeff.   Orbital     on Fragment
+ --------------------------------------------------------------------------------------
+     1       1       --         1.061 au  O             1.00      1 D:xy            1
+                        (      28.863 eV)
+     2       2       --         0.400 au  H             0.71      1 P:x             2
+                        (      10.872 eV)              -0.71      1 P:x             3
+
+
+
+                                       === B1 ===
+ Nr. of SFOs :    5
+ Cartesian basis functions that participate in this irrep (total number =     6) :
+      5     8    11    16    23    29
+
+    SFO  (index         Fragment          Generating    Expansion in Fragment Orbitals
+  indx  incl.CFs)   Occup   Orb.Energy   FragmentType  Coeff.   Orbital     on Fragment
+ --------------------------------------------------------------------------------------
+     1       1      1.333      -0.338 au  O             1.00      1 P:x             1
+                        (      -9.205 eV)
+     2       2       --         0.354 au  O             1.00      2 P:x             1
+                        (       9.644 eV)
+     3       3       --         3.831 au  O             1.00      3 P:x             1
+                        (     104.234 eV)
+     4       4       --         1.061 au  O             1.00      1 D:xz            1
+                        (      28.863 eV)
+     5       5       --         0.400 au  H             0.71      1 P:x             2
+                        (      10.872 eV)               0.71      1 P:x             3
+
+
+
+                                       === B2 ===
+ Nr. of SFOs :    9
+ Cartesian basis functions that participate in this irrep (total number =    14) :
+      6     9    12    18    20    26    21    27    22    28
+     25    31    24    30
+
+    SFO  (index         Fragment          Generating    Expansion in Fragment Orbitals
+  indx  incl.CFs)   Occup   Orb.Energy   FragmentType  Coeff.   Orbital     on Fragment
+ --------------------------------------------------------------------------------------
+     1       1      1.333      -0.338 au  O             1.00      1 P:y             1
+                        (      -9.205 eV)
+     2       2       --         0.354 au  O             1.00      2 P:y             1
+                        (       9.644 eV)
+     3       3       --         3.831 au  O             1.00      3 P:y             1
+                        (     104.234 eV)
+     4       4       --         1.061 au  O             1.00      1 D:yz            1
+                        (      28.863 eV)
+     5       5      1.000      -0.244 au  H             0.71      1 S               2
+                        (      -6.626 eV)              -0.71      1 S               3
+     6       6       --         0.093 au  H             0.71      2 S               2
+                        (       2.536 eV)              -0.71      2 S               3
+     7       7       --         1.515 au  H             0.71      3 S               2
+                        (      41.232 eV)              -0.71      3 S               3
+     8       8       --         0.400 au  H             0.71      1 P:y             2
+                        (      10.872 eV)               0.71      1 P:y             3
+     9       9       --         0.400 au  H             0.71      1 P:z             2
+                        (      10.872 eV)              -0.71      1 P:z             3
+
+
+
+ ================================
+ (Slater-type)  F U N C T I O N S  ***  (Basis and Fit)  ***
+ ================================
+  
+
+ Atom Type    1  (O)
+ ==============
+
+ Valence Basis Sets:   8
+ -----------------------
+   1 S    7.360000
+   2 S    1.720000
+   2 S    2.880000
+   2 S    7.580000
+   2 P    1.120000
+   2 P    2.080000
+   2 P    4.080000
+   3 D    2.000000
+
+ Frozen Core Shells
+ ------------------
+    S:  1
+
+ Atom Type    2  (H)
+ ==============
+
+ Valence Basis Sets:   4
+ -----------------------
+   1 S    0.690000
+   1 S    0.920000
+   1 S    1.580000
+   2 P    1.250000
+
+
+ BAS: List of all Elementary Cartesian Basis Functions
+ =====================================================
+
+ The numbering in the list below (to the right of the function characteristics) is referred
+ to in print-outs of MO eigenvectors and Mulliken populations in the BAS representation
+ (as contrasted to the SFO representation).
+
+ Notes:
+ 1. The functions are characterized by a polynomial prefactor (powers of x,y,z and r) and
+    an exponential decay factor alpha.
+ 2. Since the basis sets are specific for an atom TYPE, the individual functions occur on
+    all atoms of that type.
+ 3. The word 'Core' in the left margin signals that it is a Core Function (CF) : not a
+    degree of freedom in the valence set, but only used to ensure orthogonalization of
+    the other valence basis functions on the frozen Core Orbitals.
+
+
+ (power of) X  Y  Z  R     Alpha  on Atom
+            ==========     =====     ==========
+
+ O                                    1
+                                  ---------------------------------------------------------------------------
+    Core    0  0  0  0     7.360      1
+            0  0  0  1     1.720      2
+            0  0  0  1     2.880      3
+            0  0  0  1     7.580      4
+            1  0  0  0     1.120      5
+            0  1  0  0     1.120      6
+            0  0  1  0     1.120      7
+            1  0  0  0     2.080      8
+            0  1  0  0     2.080      9
+            0  0  1  0     2.080     10
+            1  0  0  0     4.080     11
+            0  1  0  0     4.080     12
+            0  0  1  0     4.080     13
+            2  0  0  0     2.000     14
+            1  1  0  0     2.000     15
+            1  0  1  0     2.000     16
+            0  2  0  0     2.000     17
+            0  1  1  0     2.000     18
+            0  0  2  0     2.000     19
+
+ H                                    2    3
+                                  ---------------------------------------------------------------------------
+            0  0  0  0     0.690     20   26
+            0  0  0  0     0.920     21   27
+            0  0  0  0     1.580     22   28
+            1  0  0  0     1.250     23   29
+            0  1  0  0     1.250     24   30
+            0  0  1  0     1.250     25   31
+
+ Total number of charge fitting functions (nprimf)       182
+ Total number of Cartesian basis functions (naos)         31
+ Total number of Cartesian core functions  (ncos)          1
+
+
+
+ Coordinates (Cartesian)
+ =======================
+
+     Atom                    bohr                                 angstrom                 Geometric Variables
+                   X           Y           Z              X           Y           Z       (0:frozen, *:LT par.)
+ --------------------------------------------------------------------------------------------------------------
+     1 O       0.000000    0.000000   -0.415010       0.000000    0.000000   -0.219614      1       2       3
+     2 H       0.000000    1.479746    0.730525       0.000000    0.783048    0.386577      4       5       6
+     3 H       0.000000   -1.479746    0.730525       0.000000   -0.783048    0.386577      7       8       9
+ --------------------------------------------------------------------------------------------------------------
+1
+ ***************************************************************************************************
+
+
+
+                                              ***********************
+                                              *  T E C H N I C A L  *
+                                              ***********************
+  
+
+
+
+ =============================================================
+ P A R A L L E L I Z A T I O N  and  V E C T O R I Z A T I O N
+ =============================================================
+  
+ Nr of parallel processes:                               40
+ Maximum vector length in NumInt loops:                 128
+
+ IO buffersize (Mb):                                     64.000000
+
+
+
+ ===============================
+ G E O M E T R Y   U P D A T E S
+ ===============================
+  
+ Optimization coordinates:                       Delocalized
+ Optimization code branch:                       NEW
+ Hessian update method:                          BFGS (Broyden-Fletcher-Goldfarb-Shanno)
+
+ Iterative Geometry Improvements:
+    Max. nr. of iterations:                        100
+    Convergence criteria:
+         Change in energy (hartree):                 0.0010000000
+         Gradients (au/Angstrom):                    0.0010000000
+         Cart/bondlength changes (Angstrom):         0.0100000000
+    Max. step to take:
+         Trust Radius:                               0.2000000000
+
+ GDIIS (Geometry Direct Inversion in Iteration Space):
+    First geometry cycle:                            0
+    Max. number expansion vectors:                   5
+
+
+
+ =====================
+ S C F   U P D A T E S
+ =====================
+  
+ Max. nr. of cycles:                                50
+ Convergence criterion:                              0.0000010000
+   secondary criterion:                              0.0010000000
+
+ Mix parameter (when DIIS does not apply):           0.2000000000
+ Mixed ADIIS+DIIS will be used
+    Max number of expansion vectors:                10
+    Pure ADIIS when Max([F,P]) is above              0.1000000000
+    Pure DIIS when Max([F,P]) is below               0.0010000000
+
+
+
+ =================
+ P R E C I S I O N  ***  (General: NumInt, NeglectFunctionTails, ...)  ***
+ =================
+  
+
+ NumInt:           Target precision:                 6.0000000000
+ -------           Initial precision:                6.0000000000
+                   Min. precision (optimization):    6.0000000000
+
+ Neglect Functions:          Basis functions:        0.1000000000E-07
+ ------------------          Fit functions:          0.1000000000E-07
+
+
+
+ ===========================
+ L I N E A R   S C A L I N G
+ ===========================
+  
+
+ Cut-off radii density fit:                        0.1000000000E-09
+ Overlap cut-off criterion AO matrix elements:     0.1000000000E-07
+ Cut-offs for Coulomb potential and fitted density:0.1000000000E-09
+ Cut-off criterion for Coulomb multipole terms:    0.1000000000E-09
+ Progressive Convergence parameter:                 0.000000000    
+1
+ ***************************************************************************************************
+
+
+
+                                            ***************************
+                                            *  C O M P U T A T I O N  *
+                                            ***************************
+  
+
+ Number of elements of the density matrix on this node (used, total):       190       496
+
+
+
+ ===========================================
+ Numerical Integration : Fuzzy Cells (Becke)
+ ===========================================
+  
+ Becke grid quality: GOOD           
+  
+ Lebedev angular grid order:             min:  11 max:  31
+ Nr. of radial points:                   min:  54 max:  58
+
+ Total nr. of points:      39452
+ Nr. of blocks:              312
+ Block length:               127
+ Nr. of dummy points:        172
+
+
+ Test of Precision of the Numerical Integration Grid
+ ===================================================
+
+ Integral of the Total Core Density:                   1.99999826374326
+ Relative Error:                                      -8.681E-07
+
+
+ -------------------------------------------
+  COSMO surface
+  Area             =          154.430
+  Volume           =          173.559
+  Number of Points =          408
+ -------------------------------------------
+
+
+
+ ========================
+ Density Fitting (zlmFit)
+ ========================
+  
+ ZlmFit Fit Quality: NORMAL         
+  
+ Max L-expansion:                        min:   5 max:   6
+ Nr. of radial interpolation points:     min:  36 max:  42
+
+
+
+ =====
+ S C F  ***  ScaSCF  ***
+ =====
+  
+ Initial density matrix is calculated as sum of fragments
+
+ CYCLE    1
+ SCF Error: norm([F,P])=      0.937305829926, max([F,P])=      0.343910361579
+ orbitals (Q,E):
+ ---------------
+ A1 :1...12          ( 2.00    -1.0887)  ( 2.00    -0.5083)  ( 0.00    -0.0717)  ( 0.00     0.1593)
+                     ( 0.00     0.2524)  ( 0.00     0.4056)  ( 0.00     0.7750)  ( 0.00     1.1077)
+                     ( 0.00     1.6591)  ( 0.00     1.7365)  ( 0.00     2.3644)  ( 0.00     4.6680)
+ A2 :1...2           ( 0.00     0.4767)  ( 0.00     1.4836)
+ B1 :1...5           ( 2.00    -0.4365)  ( 0.00     0.2815)  ( 0.00     0.5998)  ( 0.00     1.4815)
+                     ( 0.00     3.7388)
+ B2 :1...9           ( 2.00    -0.6196)  ( 0.00    -0.0052)  ( 0.00     0.1651)  ( 0.00     0.4288)
+                     ( 0.00     0.9656)  ( 0.00     1.0922)  ( 0.00     2.3577)  ( 0.00     2.5914)
+                     ( 0.00     5.3486)
+ Total Density=      9.99999614421116
+ Sum of C =   0.111715E+04
+
+ COSMO charges converged: Iteration #   18 Conv  3.354686E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.018508
+
+ Solvation energy (screening term,uncorrected) =    -11.613642 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01849374    0.08030357   -0.11731861
+ esol   -0.01852129
+
+ CYCLE    2
+  SDIIS (wt  0.000):  0.4113  0.5887
+ A-DIIS (wt  1.000):  0.0166  0.9834
+  DIIS coefficients:  0.0166  0.9834
+ SCF Error: norm([F,P])=      0.757596971908, max([F,P])=      0.259554839459
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.7418)  ( 2.00    -0.1817)  ( 0.00     0.0221)
+ A2 :1...1           ( 0.00     0.5888)
+ B1 :1...2           ( 2.00    -0.0978)  ( 0.00     0.4866)
+ B2 :1...2           ( 2.00    -0.3399)  ( 0.00     0.0982)
+ Total Density=      9.99999368034019
+ Sum of C =   0.111470E+04
+
+ COSMO charges converged: Iteration #   20 Conv  2.636839E-07
+ The total surface charge :      0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.002577
+
+ Solvation energy (screening term,uncorrected) =     -1.617228 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.00257206    0.02393781   -0.02909225
+ esol   -0.00258238
+
+ CYCLE    3
+  SDIIS (wt  0.000): -0.0062  0.6663  0.3398
+ A-DIIS (wt  1.000):  0.0000  0.7510  0.2490
+  DIIS coefficients:  0.0000  0.7510  0.2490
+ SCF Error: norm([F,P])=      1.479698946890, max([F,P])=      0.560139245271
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.8805)  ( 2.00    -0.3073)  ( 0.00    -0.0039)
+ A2 :1...1           ( 0.00     0.5571)
+ B1 :1...2           ( 2.00    -0.2276)  ( 0.00     0.3893)
+ B2 :1...2           ( 2.00    -0.4421)  ( 0.00     0.0719)
+ Total Density=      9.99999486322052
+ Sum of C =   0.111621E+04
+
+ COSMO charges converged: Iteration #   19 Conv  4.543490E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.008986
+
+ Solvation energy (screening term,uncorrected) =     -5.639024 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.00896590    0.05688588   -0.07485860
+ esol   -0.00900682
+
+ CYCLE    4
+  SDIIS (wt  0.000):  0.2903 -0.0464  0.7560
+ A-DIIS (wt  1.000):  0.2363  0.0000  0.7637
+  DIIS coefficients:  0.2363  0.0000  0.7637
+ SCF Error: norm([F,P])=      0.380664083743, max([F,P])=      0.130398406367
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9544)  ( 2.00    -0.3784)  ( 0.00    -0.0188)
+ A2 :1...1           ( 0.00     0.5410)
+ B1 :1...2           ( 2.00    -0.3024)  ( 0.00     0.3453)
+ B2 :1...2           ( 2.00    -0.5009)  ( 0.00     0.0561)
+ Total Density=      9.99999555919418
+ Sum of C =   0.111665E+04
+
+ COSMO charges converged: Iteration #   17 Conv  5.896065E-07
+ The total surface charge :      0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.014122
+
+ Solvation energy (screening term,uncorrected) =     -8.861652 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01410192    0.07020310   -0.09844699
+ esol   -0.01414196
+
+ CYCLE    5
+  SDIIS (wt  0.291): -0.0327 -0.0214  0.3906  0.6634
+ A-DIIS (wt  0.709):  0.0000  0.0000  0.2898  0.7102
+  DIIS coefficients: -0.0095 -0.0062  0.3192  0.6966
+ SCF Error: norm([F,P])=      0.214230908247, max([F,P])=      0.071173906958
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9198)  ( 2.00    -0.3450)  ( 0.00    -0.0124)
+ A2 :1...1           ( 0.00     0.5479)
+ B1 :1...2           ( 2.00    -0.2673)  ( 0.00     0.3636)
+ B2 :1...2           ( 2.00    -0.4731)  ( 0.00     0.0636)
+ Total Density=      9.99999523342605
+ Sum of C =   0.111646E+04
+
+ COSMO charges converged: Iteration #   16 Conv  6.200969E-07
+ The total surface charge :      0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.011599
+
+ Solvation energy (screening term,uncorrected) =     -7.278246 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01157789    0.06414998   -0.08734723
+ esol   -0.01161936
+
+ CYCLE    6
+  SDIIS (wt  0.808):  0.0001 -0.0013 -0.0463  0.1555  0.8920
+ A-DIIS (wt  0.192):  0.0000  0.0000  0.0000  0.0744  0.9256
+  DIIS coefficients:  0.0000 -0.0010 -0.0374  0.1400  0.8985
+ SCF Error: norm([F,P])=      0.059246740133, max([F,P])=      0.019997049778
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9291)  ( 2.00    -0.3540)  ( 0.00    -0.0143)
+ A2 :1...1           ( 0.00     0.5459)
+ B1 :1...2           ( 2.00    -0.2767)  ( 0.00     0.3582)
+ B2 :1...2           ( 2.00    -0.4806)  ( 0.00     0.0615)
+ Total Density=      9.99999532098431
+ Sum of C =   0.111651E+04
+
+ COSMO charges converged: Iteration #   15 Conv  4.778505E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012261
+
+ Solvation energy (screening term,uncorrected) =     -7.693632 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01223995    0.06580318   -0.09032435
+ esol   -0.01228122
+
+ CYCLE    7
+  SDIIS (wt  0.960): -0.0001  0.0002 -0.0037 -0.0116  0.1824  0.8327
+ A-DIIS (wt  0.040):  0.0000  0.0000  0.0000  0.0000  0.0495  0.9505
+  DIIS coefficients: -0.0001  0.0002 -0.0035 -0.0112  0.1771  0.8375
+ SCF Error: norm([F,P])=      0.014740034080, max([F,P])=      0.004969906768
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9271)  ( 2.00    -0.3521)  ( 0.00    -0.0139)
+ A2 :1...1           ( 0.00     0.5463)
+ B1 :1...2           ( 2.00    -0.2747)  ( 0.00     0.3593)
+ B2 :1...2           ( 2.00    -0.4790)  ( 0.00     0.0620)
+ Total Density=      9.99999530252165
+ Sum of C =   0.111650E+04
+
+ COSMO charges converged: Iteration #   15 Conv  1.727047E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012118
+
+ Solvation energy (screening term,uncorrected) =     -7.604322 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01209760    0.06545198   -0.08968850
+ esol   -0.01213892
+
+ CYCLE    8
+  SDIIS (wt  1.000):  0.0000  0.0000  0.0003 -0.0037  0.0009  0.1206  0.8817
+  DIIS coefficients:  0.0000  0.0000  0.0003 -0.0037  0.0009  0.1206  0.8817
+ SCF Error: norm([F,P])=      0.000887308519, max([F,P])=      0.000300126799
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9272)  ( 2.00    -0.3522)  ( 0.00    -0.0139)
+ A2 :1...1           ( 0.00     0.5463)
+ B1 :1...2           ( 2.00    -0.2748)  ( 0.00     0.3593)
+ B2 :1...2           ( 2.00    -0.4791)  ( 0.00     0.0619)
+ Total Density=      9.99999530356573
+ Sum of C =   0.111650E+04
+
+ COSMO charges converged: Iteration #   14 Conv  2.751509E-07
+ The total surface charge :      0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012126
+
+ Solvation energy (screening term,uncorrected) =     -7.609357 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01210562    0.06547163   -0.08972420
+ esol   -0.01214694
+
+ CYCLE    9
+  SDIIS (wt  1.000):  0.0000 -0.0000  0.0001 -0.0001 -0.0023 -0.0018  0.0881  0.9161
+  DIIS coefficients:  0.0000 -0.0000  0.0001 -0.0001 -0.0023 -0.0018  0.0881  0.9161
+ SCF Error: norm([F,P])=      0.000002918193, max([F,P])=      0.000000961603
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9272)  ( 2.00    -0.3522)  ( 0.00    -0.0139)
+ A2 :1...1           ( 0.00     0.5463)
+ B1 :1...2           ( 2.00    -0.2748)  ( 0.00     0.3593)
+ B2 :1...2           ( 2.00    -0.4791)  ( 0.00     0.0619)
+
+ SCF CONVERGED
+ Total Density=      9.99999530356364
+ Sum of C =   0.111650E+04
+
+ COSMO charges converged: Iteration #   14 Conv  4.208608E-07
+ The total surface charge :      0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012126
+
+ Solvation energy (screening term,uncorrected) =     -7.609335 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01210559    0.06547157   -0.08972406
+ esol last cycle   -0.01214691
+
+ CYCLE   10
+ *** Setting up for NEW gradients in Focky
+ *** Using FIT density in Focky
+ orbitals (Q,E):
+ ---------------
+ A1 :1...12          ( 2.00    -0.9272)  ( 2.00    -0.3522)  ( 0.00    -0.0139)  ( 0.00     0.2202)
+                     ( 0.00     0.3168)  ( 0.00     0.4677)  ( 0.00     0.8571)  ( 0.00     1.2136)
+                     ( 0.00     1.7638)  ( 0.00     1.8420)  ( 0.00     2.5059)  ( 0.00     4.8425)
+ A2 :1...2           ( 0.00     0.5463)  ( 0.00     1.6031)
+ B1 :1...5           ( 2.00    -0.2748)  ( 0.00     0.3593)  ( 0.00     0.6638)  ( 0.00     1.5958)
+                     ( 0.00     3.9195)
+ B2 :1...9           ( 2.00    -0.4791)  ( 0.00     0.0619)  ( 0.00     0.2270)  ( 0.00     0.5027)
+                     ( 0.00     1.0290)  ( 0.00     1.1935)  ( 0.00     2.4722)  ( 0.00     2.6723)
+                     ( 0.00     5.5291)
+ Total Density=      9.99999530356376
+ Sum of C =   0.111650E+04
+
+ COSMO charges converged: Iteration #   12 Conv  8.386402E-07
+ The total surface charge :      0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012126
+
+ Solvation energy (screening term,uncorrected) =     -7.609336 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01210559    0.06547156   -0.08972406
+ esol last cycle   -0.01214691
+
+
+ Fit test: (difference of exact and fit density, squared integrated, result summed over spins)
+         SCF:                                          0.00009551290092
+
+ Gross Charges per Atom (Z minus electrons)
+ ==========================================
+            -0.7594    0.3797    0.3797
+ Net Total: -0.00000000
+
+
+
+ =================================================================
+ M U L T I P O L E   D E R I V E D   C H A R G E   A N A L Y S I S
+ =================================================================
+
+ See: M. Swart, P.Th. van Duijnen, J.G. Snijders, J.Comput.Chem., (2001), p. 79-88.
+
+ --------------------------------------- 
+ Multipole derived atomic charges (a.u.)
+ --------------------------------------- 
+
+        Atom    Level:     MDC-m        MDC-d        MDC-q
+ ---------------------------------------------------------
+     1     O           -0.245922    -0.759612    -0.785290
+     2     H            0.122961     0.379806     0.392645
+     3     H            0.122961     0.379806     0.392645
+ *** Using NEW gradient routines ***
+
+
+ Geometry CYCLE 1
+ ==============
+
+ Energy gradients wrt nuclear displacements
+ ==========================================
+
+     Atom      Cartesian (a.u./angstrom)
+                 X         Y         Z
+ ----------------------------------------
+     1 O     0.000000  0.000000 -0.020931
+     2 H     0.000000  0.022444  0.010465
+     3 H    -0.000000 -0.022444  0.010465
+ ----------------------------------------
+ 
+----------------------------------------------------------------------
+Geometry Convergence after Step   1       (Hartree/Angstrom,Angstrom)
+----------------------------------------------------------------------
+current energy                               -0.52616854 Hartree
+energy change                      -0.52616854     0.00100000    F
+constrained gradient max            0.02244446     0.00100000    F
+constrained gradient rms            0.01360006     0.00066667    F
+gradient max                        0.02244446
+gradient rms                        0.01360006
+cart. step max                      0.01988835     0.01000000    F
+cart. step rms                      0.00937771     0.00666667    F
+ 
+
+
+ Coordinates (Cartesian)
+ =======================
+
+     Atom                    bohr                                 angstrom                 Geometric Variables
+                   X           Y           Z              X           Y           Z       (0:frozen, *:LT par.)
+ --------------------------------------------------------------------------------------------------------------
+     1 O       0.000000    0.000000   -0.414900       0.000000    0.000000   -0.219556      1       2       3
+     2 H       0.000000    1.442163    0.729649       0.000000    0.763160    0.386113      4       5       6
+     3 H       0.000000   -1.442163    0.729649       0.000000   -0.763160    0.386113      7       8       9
+ --------------------------------------------------------------------------------------------------------------
+
+ Number of elements of the density matrix on this node (used, total):       190       496
+
+
+
+ ===========================================
+ Numerical Integration : Fuzzy Cells (Becke)
+ ===========================================
+  
+ Becke grid quality: GOOD           
+  
+ Lebedev angular grid order:             min:  11 max:  31
+ Nr. of radial points:                   min:  54 max:  58
+
+ Total nr. of points:      39456
+ Nr. of blocks:              312
+ Block length:               127
+ Nr. of dummy points:        168
+
+
+ Test of Precision of the Numerical Integration Grid
+ ===================================================
+
+ Integral of the Total Core Density:                   1.99999778168353
+ Relative Error:                                      -1.109E-06
+
+
+ -------------------------------------------
+  COSMO surface
+  Area             =          153.642
+  Volume           =          172.530
+  Number of Points =          412
+ -------------------------------------------
+
+
+
+ ========================
+ Density Fitting (zlmFit)
+ ========================
+  
+ ZlmFit Fit Quality: NORMAL         
+  
+ Max L-expansion:                        min:   5 max:   6
+ Nr. of radial interpolation points:     min:  36 max:  42
+
+
+
+ =====
+ S C F  ***  ScaSCF  ***
+ =====
+  
+ Initial density matrix is taken from previous geometry
+
+ CYCLE    1
+ SCF Error: norm([F,P])=      0.062019749330, max([F,P])=      0.023587421276
+ orbitals (Q,E):
+ ---------------
+ A1 :1...12          ( 2.00    -0.9265)  ( 2.00    -0.3389)  ( 0.00    -0.0212)  ( 0.00     0.2215)
+                     ( 0.00     0.3370)  ( 0.00     0.4647)  ( 0.00     0.8598)  ( 0.00     1.2303)
+                     ( 0.00     1.7955)  ( 0.00     1.8394)  ( 0.00     2.5193)  ( 0.00     4.9064)
+ A2 :1...2           ( 0.00     0.5471)  ( 0.00     1.6209)
+ B1 :1...5           ( 2.00    -0.2594)  ( 0.00     0.3750)  ( 0.00     0.6707)  ( 0.00     1.6251)
+                     ( 0.00     3.9355)
+ B2 :1...9           ( 2.00    -0.4781)  ( 0.00     0.0502)  ( 0.00     0.2311)  ( 0.00     0.5169)
+                     ( 0.00     1.0395)  ( 0.00     1.1984)  ( 0.00     2.5111)  ( 0.00     2.6936)
+                     ( 0.00     5.6083)
+ Total Density=      9.99999407077886
+ Sum of C =   0.111982E+04
+
+ COSMO charges converged: Iteration #   19 Conv  3.213417E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.007808
+
+ Solvation energy (screening term,uncorrected) =     -4.899758 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.00779354    0.05415272   -0.06976924
+ esol   -0.00782298
+
+ CYCLE    2
+   MIX coefficients:  0.8000  0.2000
+ SCF Error: norm([F,P])=      0.094954948231, max([F,P])=      0.027269153980
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9311)  ( 2.00    -0.3462)  ( 0.00    -0.0199)
+ A2 :1...1           ( 0.00     0.5481)
+ B1 :1...2           ( 2.00    -0.2664)  ( 0.00     0.3704)
+ B2 :1...2           ( 2.00    -0.4812)  ( 0.00     0.0521)
+ Total Density=      9.99999416115399
+ Sum of C =   0.111976E+04
+
+ COSMO charges converged: Iteration #   15 Conv  3.981981E-07
+ The total surface charge :      0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.008918
+
+ Solvation energy (screening term,uncorrected) =     -5.596037 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.00890106    0.05636673   -0.07420244
+ esol   -0.00893465
+
+ CYCLE    3
+  SDIIS (wt  0.000): -0.7172  1.7172
+ A-DIIS (wt  1.000):  0.0000  1.0000
+  DIIS coefficients:  0.0000  1.0000
+ SCF Error: norm([F,P])=      0.053706964590, max([F,P])=      0.018807408538
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9387)  ( 2.00    -0.3629)  ( 0.00    -0.0127)
+ A2 :1...1           ( 0.00     0.5540)
+ B1 :1...2           ( 2.00    -0.2823)  ( 0.00     0.3578)
+ B2 :1...2           ( 2.00    -0.4852)  ( 0.00     0.0625)
+ Total Density=      9.99999438075655
+ Sum of C =   0.111945E+04
+
+ COSMO charges converged: Iteration #   17 Conv  3.070696E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012837
+
+ Solvation energy (screening term,uncorrected) =     -8.055212 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01281303    0.06232023   -0.08799383
+ esol   -0.01286056
+
+ CYCLE    4
+  SDIIS (wt  0.000):  1.7378 -2.0000  1.2622
+ A-DIIS (wt  1.000):  0.0000  0.1909  0.8091
+  DIIS coefficients:  0.0000  0.1909  0.8091
+ SCF Error: norm([F,P])=      0.063329856995, max([F,P])=      0.020611932166
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9235)  ( 2.00    -0.3445)  ( 0.00    -0.0096)
+ A2 :1...1           ( 0.00     0.5562)
+ B1 :1...2           ( 2.00    -0.2648)  ( 0.00     0.3668)
+ B2 :1...2           ( 2.00    -0.4731)  ( 0.00     0.0668)
+ Total Density=      9.99999416498130
+ Sum of C =   0.111940E+04
+
+ COSMO charges converged: Iteration #   16 Conv  7.037005E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.011186
+
+ Solvation energy (screening term,uncorrected) =     -7.019110 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01116243    0.05920754   -0.08157887
+ esol   -0.01120890
+
+ CYCLE    5
+  SDIIS (wt  0.000): -1.9799  2.5854 -0.3087  0.7032
+ A-DIIS (wt  1.000):  0.0000  0.0000  0.6131  0.3869
+  DIIS coefficients:  0.0000  0.0000  0.6131  0.3869
+ SCF Error: norm([F,P])=      0.088362060819, max([F,P])=      0.029647453503
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9340)  ( 2.00    -0.3546)  ( 0.00    -0.0114)
+ A2 :1...1           ( 0.00     0.5538)
+ B1 :1...2           ( 2.00    -0.2753)  ( 0.00     0.3607)
+ B2 :1...2           ( 2.00    -0.4817)  ( 0.00     0.0649)
+ Total Density=      9.99999425816894
+ Sum of C =   0.111946E+04
+
+ COSMO charges converged: Iteration #   14 Conv  9.534520E-07
+ The total surface charge :      0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.011853
+
+ Solvation energy (screening term,uncorrected) =     -7.437931 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01183011    0.06084777   -0.08455397
+ esol   -0.01187608
+
+ CYCLE    6
+  SDIIS (wt  0.982): -0.0866  0.1100  0.1451  0.0689  0.7627
+ A-DIIS (wt  0.018):  0.0000  0.0000  0.0000  0.0000  1.0000
+  DIIS coefficients: -0.0851  0.1080  0.1425  0.0676  0.7670
+ SCF Error: norm([F,P])=      0.009185055668, max([F,P])=      0.002769040029
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9342)  ( 2.00    -0.3557)  ( 0.00    -0.0113)
+ A2 :1...1           ( 0.00     0.5541)
+ B1 :1...2           ( 2.00    -0.2760)  ( 0.00     0.3603)
+ B2 :1...2           ( 2.00    -0.4819)  ( 0.00     0.0649)
+ Total Density=      9.99999427205659
+ Sum of C =   0.111945E+04
+
+ COSMO charges converged: Iteration #   14 Conv  4.805984E-07
+ The total surface charge :      0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012005
+
+ Solvation energy (screening term,uncorrected) =     -7.533198 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01198172    0.06102643   -0.08503626
+ esol   -0.01202811
+
+ CYCLE    7
+  SDIIS (wt  1.000): -0.0002 -0.0018  0.0081 -0.0063  0.1172  0.8830
+  DIIS coefficients: -0.0002 -0.0018  0.0081 -0.0063  0.1172  0.8830
+ SCF Error: norm([F,P])=      0.000331895653, max([F,P])=      0.000129974259
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9342)  ( 2.00    -0.3557)  ( 0.00    -0.0113)
+ A2 :1...1           ( 0.00     0.5541)
+ B1 :1...2           ( 2.00    -0.2760)  ( 0.00     0.3603)
+ B2 :1...2           ( 2.00    -0.4819)  ( 0.00     0.0649)
+ Total Density=      9.99999427232849
+ Sum of C =   0.111945E+04
+
+ COSMO charges converged: Iteration #   12 Conv  9.740622E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012006
+
+ Solvation energy (screening term,uncorrected) =     -7.534095 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01198315    0.06103828   -0.08505097
+ esol   -0.01202953
+
+ CYCLE    8
+  SDIIS (wt  1.000): -0.0003  0.0004  0.0000 -0.0003  0.0040  0.0350  0.9613
+  DIIS coefficients: -0.0003  0.0004  0.0000 -0.0003  0.0040  0.0350  0.9613
+ SCF Error: norm([F,P])=      0.000010191779, max([F,P])=      0.000003900103
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9342)  ( 2.00    -0.3557)  ( 0.00    -0.0113)
+ A2 :1...1           ( 0.00     0.5541)
+ B1 :1...2           ( 2.00    -0.2760)  ( 0.00     0.3603)
+ B2 :1...2           ( 2.00    -0.4819)  ( 0.00     0.0649)
+ Total Density=      9.99999427232661
+ Sum of C =   0.111945E+04
+
+ COSMO charges converged: Iteration #   14 Conv  1.607979E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012006
+
+ Solvation energy (screening term,uncorrected) =     -7.534141 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01198323    0.06103851   -0.08505134
+ esol   -0.01202961
+
+ CYCLE    9
+  SDIIS (wt  1.000):  0.0000 -0.0000 -0.0000  0.0000 -0.0000  0.0003  0.0485  0.9512
+  DIIS coefficients:  0.0000 -0.0000 -0.0000  0.0000 -0.0000  0.0003  0.0485  0.9512
+ SCF Error: norm([F,P])=      0.000001659282, max([F,P])=      0.000000609445
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9342)  ( 2.00    -0.3557)  ( 0.00    -0.0113)
+ A2 :1...1           ( 0.00     0.5541)
+ B1 :1...2           ( 2.00    -0.2760)  ( 0.00     0.3603)
+ B2 :1...2           ( 2.00    -0.4819)  ( 0.00     0.0649)
+
+ SCF CONVERGED
+ Total Density=      9.99999427232519
+ Sum of C =   0.111945E+04
+
+ COSMO charges converged: Iteration #   13 Conv  7.405302E-07
+ The total surface charge :      0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012006
+
+ Solvation energy (screening term,uncorrected) =     -7.534136 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01198322    0.06103848   -0.08505130
+ esol last cycle   -0.01202960
+
+ CYCLE   10
+ *** Setting up for NEW gradients in Focky
+ *** Using FIT density in Focky
+ orbitals (Q,E):
+ ---------------
+ A1 :1...12          ( 2.00    -0.9342)  ( 2.00    -0.3557)  ( 0.00    -0.0113)  ( 0.00     0.2300)
+                     ( 0.00     0.3155)  ( 0.00     0.4658)  ( 0.00     0.8507)  ( 0.00     1.2367)
+                     ( 0.00     1.7933)  ( 0.00     1.8352)  ( 0.00     2.4981)  ( 0.00     4.8979)
+ A2 :1...2           ( 0.00     0.5541)  ( 0.00     1.6103)
+ B1 :1...5           ( 2.00    -0.2760)  ( 0.00     0.3603)  ( 0.00     0.6610)  ( 0.00     1.6154)
+                     ( 0.00     3.9190)
+ B2 :1...9           ( 2.00    -0.4819)  ( 0.00     0.0649)  ( 0.00     0.2331)  ( 0.00     0.5049)
+                     ( 0.00     1.0495)  ( 0.00     1.2055)  ( 0.00     2.5051)  ( 0.00     2.6948)
+                     ( 0.00     5.6004)
+ Total Density=      9.99999427232516
+ Sum of C =   0.111945E+04
+
+ COSMO charges converged: Iteration #   14 Conv  2.798172E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012006
+
+ Solvation energy (screening term,uncorrected) =     -7.534136 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01198322    0.06103848   -0.08505130
+ esol last cycle   -0.01202960
+
+
+ Fit test: (difference of exact and fit density, squared integrated, result summed over spins)
+         SCF:                                          0.00010244280542
+
+ Gross Charges per Atom (Z minus electrons)
+ ==========================================
+            -0.7647    0.3824    0.3824
+ Net Total: -0.00000000
+
+
+
+ =================================================================
+ M U L T I P O L E   D E R I V E D   C H A R G E   A N A L Y S I S
+ =================================================================
+
+ See: M. Swart, P.Th. van Duijnen, J.G. Snijders, J.Comput.Chem., (2001), p. 79-88.
+
+ --------------------------------------- 
+ Multipole derived atomic charges (a.u.)
+ --------------------------------------- 
+
+        Atom    Level:     MDC-m        MDC-d        MDC-q
+ ---------------------------------------------------------
+     1     O           -0.233245    -0.763427    -0.788883
+     2     H            0.116622     0.381714     0.394442
+     3     H            0.116622     0.381714     0.394442
+ *** Using NEW gradient routines ***
+
+
+ Geometry CYCLE 2
+ ==============
+
+ Energy gradients wrt nuclear displacements
+ ==========================================
+
+     Atom      Cartesian (a.u./angstrom)
+                 X         Y         Z
+ ----------------------------------------
+     1 O     0.000000 -0.000000  0.004943
+     2 H     0.000000 -0.002776 -0.002471
+     3 H     0.000000  0.002776 -0.002471
+ ----------------------------------------
+
+ dE(predicted):    -0.45117E-03, dE(actual):    -0.39572E-03, Trust radius:    0.346410, all in a.u.
+ 
+----------------------------------------------------------------------
+Geometry Convergence after Step   2       (Hartree/Angstrom,Angstrom)
+----------------------------------------------------------------------
+current energy                               -0.52656427 Hartree
+energy change                      -0.00039572     0.00100000    T
+constrained gradient max            0.00494253     0.00100000    F
+constrained gradient rms            0.00240489     0.00066667    F
+gradient max                        0.00494253
+gradient rms                        0.00240489
+cart. step max                      0.00147670     0.01000000    T
+cart. step rms                      0.00095792     0.00666667    T
+ 
+
+
+ Coordinates (Cartesian)
+ =======================
+
+     Atom                    bohr                                 angstrom                 Geometric Variables
+                   X           Y           Z              X           Y           Z       (0:frozen, *:LT par.)
+ --------------------------------------------------------------------------------------------------------------
+     1 O       0.000000    0.000000   -0.415252       0.000000    0.000000   -0.219742      1       2       3
+     2 H       0.000000    1.444790    0.732439       0.000000    0.764550    0.387590      4       5       6
+     3 H       0.000000   -1.444790    0.732439       0.000000   -0.764550    0.387590      7       8       9
+ --------------------------------------------------------------------------------------------------------------
+
+ Number of elements of the density matrix on this node (used, total):       190       496
+
+
+
+ ===========================================
+ Numerical Integration : Fuzzy Cells (Becke)
+ ===========================================
+  
+ Becke grid quality: GOOD           
+  
+ Lebedev angular grid order:             min:  11 max:  31
+ Nr. of radial points:                   min:  54 max:  58
+
+ Total nr. of points:      39456
+ Nr. of blocks:              312
+ Block length:               127
+ Nr. of dummy points:        168
+
+
+ Test of Precision of the Numerical Integration Grid
+ ===================================================
+
+ Integral of the Total Core Density:                   1.99999775812567
+ Relative Error:                                      -1.121E-06
+
+
+ -------------------------------------------
+  COSMO surface
+  Area             =          153.756
+  Volume           =          172.683
+  Number of Points =          412
+ -------------------------------------------
+
+
+
+ ========================
+ Density Fitting (zlmFit)
+ ========================
+  
+ ZlmFit Fit Quality: NORMAL         
+  
+ Max L-expansion:                        min:   5 max:   6
+ Nr. of radial interpolation points:     min:  36 max:  42
+
+
+
+ =====
+ S C F  ***  ScaSCF  ***
+ =====
+  
+ Initial density matrix is taken from previous geometry
+
+ CYCLE    1
+ SCF Error: norm([F,P])=      0.058805918693, max([F,P])=      0.020254452032
+ orbitals (Q,E):
+ ---------------
+ A1 :1...12          ( 2.00    -0.9305)  ( 2.00    -0.3429)  ( 0.00    -0.0249)  ( 0.00     0.2166)
+                     ( 0.00     0.3335)  ( 0.00     0.4604)  ( 0.00     0.8562)  ( 0.00     1.2234)
+                     ( 0.00     1.7895)  ( 0.00     1.8322)  ( 0.00     2.5156)  ( 0.00     4.8985)
+ A2 :1...2           ( 0.00     0.5420)  ( 0.00     1.6150)
+ B1 :1...5           ( 2.00    -0.2637)  ( 0.00     0.3709)  ( 0.00     0.6659)  ( 0.00     1.6192)
+                     ( 0.00     3.9320)
+ B2 :1...9           ( 2.00    -0.4818)  ( 0.00     0.0467)  ( 0.00     0.2260)  ( 0.00     0.5134)
+                     ( 0.00     1.0335)  ( 0.00     1.1921)  ( 0.00     2.5030)  ( 0.00     2.6879)
+                     ( 0.00     5.5920)
+ Total Density=      9.99999405771179
+ Sum of C =   0.111945E+04
+
+ COSMO charges converged: Iteration #   19 Conv  3.058722E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.007713
+
+ Solvation energy (screening term,uncorrected) =     -4.839810 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.00769853    0.05443883   -0.06986428
+ esol   -0.00772693
+
+ CYCLE    2
+  SDIIS (wt  0.000):  0.6416  0.3584
+ A-DIIS (wt  1.000):  0.4656  0.5344
+  DIIS coefficients:  0.4656  0.5344
+ SCF Error: norm([F,P])=      0.100766344560, max([F,P])=      0.029172812193
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9408)  ( 2.00    -0.3608)  ( 0.00    -0.0197)
+ A2 :1...1           ( 0.00     0.5471)
+ B1 :1...2           ( 2.00    -0.2807)  ( 0.00     0.3604)
+ B2 :1...2           ( 2.00    -0.4882)  ( 0.00     0.0534)
+ Total Density=      9.99999431223703
+ Sum of C =   0.111926E+04
+
+ COSMO charges converged: Iteration #   16 Conv  8.810841E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.010929
+
+ Solvation energy (screening term,uncorrected) =     -6.857747 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01090886    0.06038527   -0.08224230
+ esol   -0.01094818
+
+ CYCLE    3
+  SDIIS (wt  0.000):  0.4586  0.2958  0.2457
+ A-DIIS (wt  1.000):  0.0000  0.0000  1.0000
+  DIIS coefficients:  0.0000  0.0000  1.0000
+ SCF Error: norm([F,P])=      0.063953252698, max([F,P])=      0.025448547416
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9182)  ( 2.00    -0.3418)  ( 0.00    -0.0092)
+ A2 :1...1           ( 0.00     0.5572)
+ B1 :1...2           ( 2.00    -0.2611)  ( 0.00     0.3689)
+ B2 :1...2           ( 2.00    -0.4686)  ( 0.00     0.0668)
+ Total Density=      9.99999415627691
+ Sum of C =   0.111897E+04
+
+ COSMO charges converged: Iteration #   14 Conv  4.731939E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.011173
+
+ Solvation energy (screening term,uncorrected) =     -7.011083 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01114930    0.05924154   -0.08158729
+ esol   -0.01119644
+
+ CYCLE    4
+  SDIIS (wt  0.000): -0.1706  0.6801  0.4905
+ A-DIIS (wt  1.000):  0.0000  0.6859  0.3141
+  DIIS coefficients:  0.0000  0.6859  0.3141
+ SCF Error: norm([F,P])=      0.108549003332, max([F,P])=      0.036646751675
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9318)  ( 2.00    -0.3545)  ( 0.00    -0.0117)
+ A2 :1...1           ( 0.00     0.5540)
+ B1 :1...2           ( 2.00    -0.2745)  ( 0.00     0.3613)
+ B2 :1...2           ( 2.00    -0.4796)  ( 0.00     0.0643)
+ Total Density=      9.99999427373442
+ Sum of C =   0.111905E+04
+
+ COSMO charges converged: Iteration #   15 Conv  6.532379E-07
+ The total surface charge :      0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012008
+
+ Solvation energy (screening term,uncorrected) =     -7.535341 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01198515    0.06135244   -0.08536910
+ esol   -0.01203152
+
+ CYCLE    5
+  SDIIS (wt  0.983):  0.1025 -0.2247 -0.2874  1.4095
+ A-DIIS (wt  0.017):  0.0000  0.0000  0.0000  1.0000
+  DIIS coefficients:  0.1007 -0.2207 -0.2823  1.4024
+ SCF Error: norm([F,P])=      0.008289364636, max([F,P])=      0.002727172414
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9333)  ( 2.00    -0.3556)  ( 0.00    -0.0117)
+ A2 :1...1           ( 0.00     0.5536)
+ B1 :1...2           ( 2.00    -0.2758)  ( 0.00     0.3602)
+ B2 :1...2           ( 2.00    -0.4811)  ( 0.00     0.0645)
+ Total Density=      9.99999427230519
+ Sum of C =   0.111906E+04
+
+ COSMO charges converged: Iteration #   13 Conv  7.649149E-07
+ The total surface charge :      0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012028
+
+ Solvation energy (screening term,uncorrected) =     -7.547817 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01200517    0.06148954   -0.08554596
+ esol   -0.01205125
+
+ CYCLE    6
+  SDIIS (wt  1.000):  0.0144 -0.0370 -0.0405  0.1245  0.9386
+  DIIS coefficients:  0.0144 -0.0370 -0.0405  0.1245  0.9386
+ SCF Error: norm([F,P])=      0.000367403563, max([F,P])=      0.000113945204
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9334)  ( 2.00    -0.3556)  ( 0.00    -0.0117)
+ A2 :1...1           ( 0.00     0.5536)
+ B1 :1...2           ( 2.00    -0.2759)  ( 0.00     0.3601)
+ B2 :1...2           ( 2.00    -0.4811)  ( 0.00     0.0646)
+ Total Density=      9.99999427281740
+ Sum of C =   0.111906E+04
+
+ COSMO charges converged: Iteration #   12 Conv  9.099106E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012032
+
+ Solvation energy (screening term,uncorrected) =     -7.550502 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01200945    0.06150579   -0.08557077
+ esol   -0.01205553
+
+ CYCLE    7
+  SDIIS (wt  1.000):  0.0004 -0.0011 -0.0011  0.0040  0.0482  0.9495
+  DIIS coefficients:  0.0004 -0.0011 -0.0011  0.0040  0.0482  0.9495
+ SCF Error: norm([F,P])=      0.000015517186, max([F,P])=      0.000004922265
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9334)  ( 2.00    -0.3556)  ( 0.00    -0.0117)
+ A2 :1...1           ( 0.00     0.5536)
+ B1 :1...2           ( 2.00    -0.2759)  ( 0.00     0.3601)
+ B2 :1...2           ( 2.00    -0.4811)  ( 0.00     0.0646)
+ Total Density=      9.99999427278384
+ Sum of C =   0.111906E+04
+
+ COSMO charges converged: Iteration #   15 Conv  1.048562E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012032
+
+ Solvation energy (screening term,uncorrected) =     -7.550343 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01200920    0.06150511   -0.08556958
+ esol   -0.01205528
+
+ CYCLE    8
+  SDIIS (wt  1.000): -0.0000  0.0000  0.0000 -0.0000  0.0010  0.0491  0.9499
+  DIIS coefficients: -0.0000  0.0000  0.0000 -0.0000  0.0010  0.0491  0.9499
+ SCF Error: norm([F,P])=      0.000003440795, max([F,P])=      0.000001221453
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9334)  ( 2.00    -0.3556)  ( 0.00    -0.0117)
+ A2 :1...1           ( 0.00     0.5536)
+ B1 :1...2           ( 2.00    -0.2759)  ( 0.00     0.3601)
+ B2 :1...2           ( 2.00    -0.4811)  ( 0.00     0.0646)
+ Total Density=      9.99999427278097
+ Sum of C =   0.111906E+04
+
+ COSMO charges converged: Iteration #   14 Conv  1.208005E-07
+ The total surface charge :      0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012032
+
+ Solvation energy (screening term,uncorrected) =     -7.550326 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01200917    0.06150503   -0.08556945
+ esol   -0.01205525
+
+ CYCLE    9
+  SDIIS (wt  1.000): -0.0000  0.0000  0.0000 -0.0000 -0.0001 -0.0021  0.0081  0.9941
+  DIIS coefficients: -0.0000  0.0000  0.0000 -0.0000 -0.0001 -0.0021  0.0081  0.9941
+ SCF Error: norm([F,P])=      0.000000094241, max([F,P])=      0.000000034049
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9334)  ( 2.00    -0.3556)  ( 0.00    -0.0117)
+ A2 :1...1           ( 0.00     0.5536)
+ B1 :1...2           ( 2.00    -0.2759)  ( 0.00     0.3601)
+ B2 :1...2           ( 2.00    -0.4811)  ( 0.00     0.0646)
+
+ SCF CONVERGED
+ Total Density=      9.99999427278103
+ Sum of C =   0.111906E+04
+
+ COSMO charges converged: Iteration #   14 Conv  4.915178E-07
+ The total surface charge :      0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012032
+
+ Solvation energy (screening term,uncorrected) =     -7.550326 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01200917    0.06150503   -0.08556945
+ esol last cycle   -0.01205525
+
+ CYCLE   10
+ *** Setting up for NEW gradients in Focky
+ *** Using FIT density in Focky
+ orbitals (Q,E):
+ ---------------
+ A1 :1...12          ( 2.00    -0.9334)  ( 2.00    -0.3556)  ( 0.00    -0.0117)  ( 0.00     0.2290)
+                     ( 0.00     0.3155)  ( 0.00     0.4655)  ( 0.00     0.8516)  ( 0.00     1.2342)
+                     ( 0.00     1.7922)  ( 0.00     1.8323)  ( 0.00     2.4978)  ( 0.00     4.8940)
+ A2 :1...2           ( 0.00     0.5536)  ( 0.00     1.6086)
+ B1 :1...5           ( 2.00    -0.2759)  ( 0.00     0.3601)  ( 0.00     0.6605)  ( 0.00     1.6141)
+                     ( 0.00     3.9190)
+ B2 :1...9           ( 2.00    -0.4811)  ( 0.00     0.0646)  ( 0.00     0.2321)  ( 0.00     0.5048)
+                     ( 0.00     1.0478)  ( 0.00     1.2035)  ( 0.00     2.5018)  ( 0.00     2.6933)
+                     ( 0.00     5.5877)
+ Total Density=      9.99999427278105
+ Sum of C =   0.111906E+04
+
+ COSMO charges converged: Iteration #   15 Conv  9.430413E-08
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012032
+
+ Solvation energy (screening term,uncorrected) =     -7.550326 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01200917    0.06150503   -0.08556945
+ esol last cycle   -0.01205525
+
+
+ Fit test: (difference of exact and fit density, squared integrated, result summed over spins)
+         SCF:                                          0.00010170684876
+
+ Gross Charges per Atom (Z minus electrons)
+ ==========================================
+            -0.7645    0.3823    0.3823
+ Net Total: -0.00000000
+
+
+
+ =================================================================
+ M U L T I P O L E   D E R I V E D   C H A R G E   A N A L Y S I S
+ =================================================================
+
+ See: M. Swart, P.Th. van Duijnen, J.G. Snijders, J.Comput.Chem., (2001), p. 79-88.
+
+ --------------------------------------- 
+ Multipole derived atomic charges (a.u.)
+ --------------------------------------- 
+
+        Atom    Level:     MDC-m        MDC-d        MDC-q
+ ---------------------------------------------------------
+     1     O           -0.234691    -0.762520    -0.788077
+     2     H            0.117346     0.381260     0.394039
+     3     H            0.117346     0.381260     0.394039
+ *** Using NEW gradient routines ***
+
+
+ Geometry CYCLE 3
+ ==============
+
+ Energy gradients wrt nuclear displacements
+ ==========================================
+
+     Atom      Cartesian (a.u./angstrom)
+                 X         Y         Z
+ ----------------------------------------
+     1 O     0.000000  0.000000  0.000553
+     2 H    -0.000000  0.000146 -0.000277
+     3 H     0.000000 -0.000146 -0.000277
+ ----------------------------------------
+
+ dE(predicted):    -0.79668E-05, dE(actual):    -0.91351E-05, Trust radius:    0.346410, all in a.u.
+ 
+---------------------------------------------------------
+Geometry Convergence after Step   3       ** CONVERGED **
+---------------------------------------------------------
+current energy                               -0.52657340 Hartree
+energy change                      -0.00000914     0.00100000    T
+constrained gradient max            0.00055329     0.00100000    T
+constrained gradient rms            0.00023614     0.00066667    T
+gradient max                        0.00055329
+gradient rms                        0.00023614
+cart. step max                      0.00053958     0.01000000    T
+cart. step rms                      0.00030896     0.00666667    T
+ 
+
+ Number of elements of the density matrix on this node (used, total):       190       496
+
+
+
+ ===========================================
+ Numerical Integration : Fuzzy Cells (Becke)
+ ===========================================
+  
+ Becke grid quality: GOOD           
+  
+ Lebedev angular grid order:             min:  11 max:  31
+ Nr. of radial points:                   min:  54 max:  58
+
+ Total nr. of points:      39456
+ Nr. of blocks:              312
+ Block length:               127
+ Nr. of dummy points:        168
+
+
+ Test of Precision of the Numerical Integration Grid
+ ===================================================
+
+ Integral of the Total Core Density:                   1.99999775812567
+ Relative Error:                                      -1.121E-06
+
+
+ -------------------------------------------
+  COSMO surface
+  Area             =          153.756
+  Volume           =          172.683
+  Number of Points =          412
+ -------------------------------------------
+
+
+
+ ========================
+ Density Fitting (zlmFit)
+ ========================
+  
+ ZlmFit Fit Quality: NORMAL         
+  
+ Max L-expansion:                        min:   5 max:   6
+ Nr. of radial interpolation points:     min:  36 max:  42
+
+
+
+ =====
+ S C F  ***  ScaSCF  ***
+ =====
+  
+ Initial density matrix is taken from previous geometry
+
+ CYCLE    1
+ SCF Error: norm([F,P])=      0.058506132464, max([F,P])=      0.028933180400
+ orbitals (Q,E):
+ ---------------
+ A1 :1...12          ( 2.00    -0.9298)  ( 2.00    -0.3424)  ( 0.00    -0.0245)  ( 0.00     0.2171)
+                     ( 0.00     0.3340)  ( 0.00     0.4609)  ( 0.00     0.8568)  ( 0.00     1.2241)
+                     ( 0.00     1.7902)  ( 0.00     1.8328)  ( 0.00     2.5161)  ( 0.00     4.8991)
+ A2 :1...2           ( 0.00     0.5427)  ( 0.00     1.6156)
+ B1 :1...5           ( 2.00    -0.2631)  ( 0.00     0.3714)  ( 0.00     0.6665)  ( 0.00     1.6198)
+                     ( 0.00     3.9325)
+ B2 :1...9           ( 2.00    -0.4811)  ( 0.00     0.0471)  ( 0.00     0.2266)  ( 0.00     0.5139)
+                     ( 0.00     1.0341)  ( 0.00     1.1927)  ( 0.00     2.5037)  ( 0.00     2.6886)
+                     ( 0.00     5.5925)
+ Total Density=      9.99999405979384
+ Sum of C =   0.111944E+04
+
+ COSMO charges converged: Iteration #   19 Conv  3.070514E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.007728
+
+ Solvation energy (screening term,uncorrected) =     -4.849559 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.00771401    0.05444961   -0.06990614
+ esol   -0.00774252
+
+ CYCLE    2
+  SDIIS (wt  0.000):  0.6411  0.3589
+ A-DIIS (wt  1.000):  0.6539  0.3461
+  DIIS coefficients:  0.6539  0.3461
+ SCF Error: norm([F,P])=      0.099985697282, max([F,P])=      0.057205868701
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9366)  ( 2.00    -0.3541)  ( 0.00    -0.0212)
+ A2 :1...1           ( 0.00     0.5458)
+ B1 :1...2           ( 2.00    -0.2742)  ( 0.00     0.3645)
+ B2 :1...2           ( 2.00    -0.4854)  ( 0.00     0.0513)
+ Total Density=      9.99999422395582
+ Sum of C =   0.111933E+04
+
+ COSMO charges converged: Iteration #   17 Conv  2.197144E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.009751
+
+ Solvation energy (screening term,uncorrected) =     -6.118831 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.00973308    0.05836662   -0.07786857
+ esol   -0.00976888
+
+ CYCLE    3
+  SDIIS (wt  0.000):  0.4565  0.1631  0.3804
+ A-DIIS (wt  1.000):  0.3448  0.0000  0.6552
+  DIIS coefficients:  0.3448  0.0000  0.6552
+ SCF Error: norm([F,P])=      0.040825560149, max([F,P])=      0.014327215597
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9293)  ( 2.00    -0.3498)  ( 0.00    -0.0157)
+ A2 :1...1           ( 0.00     0.5509)
+ B1 :1...2           ( 2.00    -0.2695)  ( 0.00     0.3658)
+ B2 :1...2           ( 2.00    -0.4786)  ( 0.00     0.0584)
+ Total Density=      9.99999420858475
+ Sum of C =   0.111917E+04
+
+ COSMO charges converged: Iteration #   17 Conv  2.013202E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.010510
+
+ Solvation energy (screening term,uncorrected) =     -6.595264 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01048978    0.05904783   -0.08006827
+ esol   -0.01053067
+
+ CYCLE    4
+  SDIIS (wt  0.806): -0.4385  0.2855  1.1530
+ A-DIIS (wt  0.194):  0.0000  0.0000  1.0000
+  DIIS coefficients: -0.3534  0.2301  1.1233
+ SCF Error: norm([F,P])=      0.036043498581, max([F,P])=      0.020215203020
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9352)  ( 2.00    -0.3571)  ( 0.00    -0.0123)
+ A2 :1...1           ( 0.00     0.5531)
+ B1 :1...2           ( 2.00    -0.2776)  ( 0.00     0.3594)
+ B2 :1...2           ( 2.00    -0.4824)  ( 0.00     0.0638)
+ Total Density=      9.99999429349839
+ Sum of C =   0.111907E+04
+
+ COSMO charges converged: Iteration #   16 Conv  2.209670E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012131
+
+ Solvation energy (screening term,uncorrected) =     -7.612382 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01210815    0.06176849   -0.08603069
+ esol   -0.01215406
+
+ CYCLE    5
+  SDIIS (wt  0.952):  0.0574 -0.1966  0.1959  0.9433
+ A-DIIS (wt  0.048):  0.0000  0.0000  0.0000  1.0000
+  DIIS coefficients:  0.0547 -0.1872  0.1866  0.9460
+ SCF Error: norm([F,P])=      0.013739215993, max([F,P])=      0.005735973178
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9332)  ( 2.00    -0.3555)  ( 0.00    -0.0116)
+ A2 :1...1           ( 0.00     0.5536)
+ B1 :1...2           ( 2.00    -0.2757)  ( 0.00     0.3603)
+ B2 :1...2           ( 2.00    -0.4810)  ( 0.00     0.0646)
+ Total Density=      9.99999427055986
+ Sum of C =   0.111906E+04
+
+ COSMO charges converged: Iteration #   14 Conv  1.025623E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012017
+
+ Solvation energy (screening term,uncorrected) =     -7.541014 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01199433    0.06146278   -0.08549752
+ esol   -0.01204042
+
+ CYCLE    6
+  SDIIS (wt  1.000):  0.0134 -0.0093 -0.0279  0.1208  0.9031
+  DIIS coefficients:  0.0134 -0.0093 -0.0279  0.1208  0.9031
+ SCF Error: norm([F,P])=      0.001606983133, max([F,P])=      0.000650300107
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9334)  ( 2.00    -0.3556)  ( 0.00    -0.0117)
+ A2 :1...1           ( 0.00     0.5536)
+ B1 :1...2           ( 2.00    -0.2759)  ( 0.00     0.3601)
+ B2 :1...2           ( 2.00    -0.4811)  ( 0.00     0.0646)
+ Total Density=      9.99999427281224
+ Sum of C =   0.111906E+04
+
+ COSMO charges converged: Iteration #   14 Conv  1.356983E-07
+ The total surface charge :      0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012032
+
+ Solvation energy (screening term,uncorrected) =     -7.550485 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01200942    0.06150570   -0.08557063
+ esol   -0.01205550
+
+ CYCLE    7
+  SDIIS (wt  1.000):  0.0004 -0.0002 -0.0007  0.0025  0.0277  0.9705
+  DIIS coefficients:  0.0004 -0.0002 -0.0007  0.0025  0.0277  0.9705
+ SCF Error: norm([F,P])=      0.000018630907, max([F,P])=      0.000008410454
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9334)  ( 2.00    -0.3556)  ( 0.00    -0.0117)
+ A2 :1...1           ( 0.00     0.5536)
+ B1 :1...2           ( 2.00    -0.2759)  ( 0.00     0.3601)
+ B2 :1...2           ( 2.00    -0.4811)  ( 0.00     0.0646)
+ Total Density=      9.99999427277973
+ Sum of C =   0.111906E+04
+
+ COSMO charges converged: Iteration #   14 Conv  4.462488E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012032
+
+ Solvation energy (screening term,uncorrected) =     -7.550321 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01200916    0.06150501   -0.08556941
+ esol   -0.01205524
+
+ CYCLE    8
+  SDIIS (wt  1.000): -0.0000  0.0000 -0.0000  0.0000  0.0004  0.0349  0.9647
+  DIIS coefficients: -0.0000  0.0000 -0.0000  0.0000  0.0004  0.0349  0.9647
+ SCF Error: norm([F,P])=      0.000001398757, max([F,P])=      0.000000567856
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9334)  ( 2.00    -0.3556)  ( 0.00    -0.0117)
+ A2 :1...1           ( 0.00     0.5536)
+ B1 :1...2           ( 2.00    -0.2759)  ( 0.00     0.3601)
+ B2 :1...2           ( 2.00    -0.4811)  ( 0.00     0.0646)
+
+ SCF CONVERGED
+ Total Density=      9.99999427278109
+ Sum of C =   0.111906E+04
+
+ COSMO charges converged: Iteration #   15 Conv  1.069160E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012032
+
+ Solvation energy (screening term,uncorrected) =     -7.550326 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01200917    0.06150503   -0.08556945
+ esol last cycle   -0.01205525
+
+ CYCLE    9
+1
+ ***************************************************************************************************
+
+
+
+                                                *******************
+                                                *  R E S U L T S  *
+                                                *******************
+  
+ *** Setting up for NEW gradients in Focky
+ *** Using FIT density in Focky
+
+ Scaled ZORA Orbital Energies, per Irrep and Spin:
+ =================================================
+                        Occup              E (au)              E (eV)       Diff (eV) with prev. cycle
+                        -----      --------------------        ------       --------------------------
+ A1
+               1        2.000     -0.93339793926452E+00       -25.399               3.99E-07
+               2        2.000     -0.35562959281217E+00        -9.677               3.66E-07
+               3        0.000     -0.11661514698517E-01        -0.317
+               4        0.000      0.22895794490580E+00         6.230
+               5        0.000      0.31547556778948E+00         8.585
+               6        0.000      0.46545550137024E+00        12.666
+               7        0.000      0.85162351553527E+00        23.174
+               8        0.000      0.12342029668903E+01        33.584
+               9        0.000      0.17921815295474E+01        48.768
+              10        0.000      0.18323442013453E+01        49.861
+              11        0.000      0.24977611917388E+01        67.968
+              12        0.000      0.48940416829121E+01       133.174
+ A2
+               1        0.000      0.55357529671393E+00        15.064
+               2        0.000      0.16085500761929E+01        43.771
+ B1
+               1        2.000     -0.27588995192900E+00        -7.507               3.63E-07
+               2        0.000      0.36014732777203E+00         9.800
+               3        0.000      0.66045077715509E+00        17.972
+               4        0.000      0.16140900152269E+01        43.922
+               5        0.000      0.39190208271450E+01       106.642
+ B2
+               1        2.000     -0.48110603125472E+00       -13.092               3.31E-07
+               2        0.000      0.64561471177728E-01         1.757
+               3        0.000      0.23205467840791E+00         6.315
+               4        0.000      0.50480209643763E+00        13.736
+               5        0.000      0.10478135718909E+01        28.512
+               6        0.000      0.12035029223199E+01        32.749
+               7        0.000      0.25018477452222E+01        68.079
+               8        0.000      0.26933293645986E+01        73.289
+               9        0.000      0.55876563822165E+01       152.048
+  
+ HOMO :        1 B1               -0.27588995192900E+00
+ LUMO :        3 A1               -0.11661514698517E-01
+  
+
+
+ Orbital Energies, all Irreps
+ ========================================
+
+ Irrep        no.  (spin)   Occup              E (au)                E (eV)
+ ---------------------------------------------------------------------------
+ A1            1             2.00       -0.93339793926452E+00       -25.3991
+ B2            1             2.00       -0.48110603125472E+00       -13.0916
+ A1            2             2.00       -0.35562959281217E+00        -9.6772
+ B1            1             2.00       -0.27588995192900E+00        -7.5073
+ A1            3             0.00       -0.11661514698517E-01        -0.3173
+ B2            2             0.00        0.64561471177728E-01         1.7568
+ A1            4             0.00        0.22895794490580E+00         6.2303
+ B2            3             0.00        0.23205467840791E+00         6.3145
+ A1            5             0.00        0.31547556778948E+00         8.5845
+ B1            2             0.00        0.36014732777203E+00         9.8001
+ A1            6             0.00        0.46545550137024E+00        12.6657
+ B2            4             0.00        0.50480209643763E+00        13.7364
+ A2            1             0.00        0.55357529671393E+00        15.0636
+ B1            3             0.00        0.66045077715509E+00        17.9718
+ A1            7             0.00        0.85162351553527E+00        23.1739
+ B2            5             0.00        0.10478135718909E+01        28.5125
+ B2            6             0.00        0.12035029223199E+01        32.7490
+ A1            8             0.00        0.12342029668903E+01        33.5844
+ A2            2             0.00        0.16085500761929E+01        43.7709
+ B1            4             0.00        0.16140900152269E+01        43.9216
+ A1            9             0.00        0.17921815295474E+01        48.7677
+ A1           10             0.00        0.18323442013453E+01        49.8606
+ A1           11             0.00        0.24977611917388E+01        67.9675
+ B2            7             0.00        0.25018477452222E+01        68.0787
+ B2            8             0.00        0.26933293645986E+01        73.2892
+ B1            5             0.00        0.39190208271450E+01       106.6420
+ A1           12             0.00        0.48940416829121E+01       133.1737
+ B2            9             0.00        0.55876563822165E+01       152.0479
+ A1           13             0.00        0.34492722067496E+02       938.5947
+ Total Density=      9.99999427278105
+ Sum of C =   0.111906E+04
+
+ COSMO charges converged: Iteration #   14 Conv  1.047262E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012032
+
+ Solvation energy (screening term,uncorrected) =     -7.550326 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01200917    0.06150503   -0.08556945
+ esol last cycle   -0.01205525
+
+
+ Scaled ZORA Orbital Energies of the Core Orbitals:
+ ==================================================
+
+ (Note that the atoms are grouped by atomtype, see the labels, and may hence NOT be in input order)
+
+ AtomType  Orbital  Atom                   E (au)                        E (eV)
+ --------  -------  ----           --------------------        ----------------
+ O           1S        1          -0.18808100820615E+02                -511.794
+
+
+ Fit test: (difference of exact and fit density, squared integrated, result summed over spins)
+         Sum-of-Fragments:                             0.00000000001107
+         Orthogonalized Fragments:                     0.00002440062317
+         SCF:                                          0.00010170684873
+
+
+
+ ==========================
+ Electron Density at Nuclei
+ ==========================
+  
+ The electron density is calculated at points on a small sphere around the center of a nucleus.
+ The printed electron density is the average electron density on these points.
+ The radius of the sphere is the printed approximate finite nuclear radius.
+ Note: ZORA-4 density is used, which includes small component density
+
+         Atom        Nuclear Radius (Angstrom)             Electron Density (a.u.)
+         ----        -------------------------             -----------------------
+     1)   O                 0.0000345546                              315.29451
+     2)   H                 0.0000181514                                0.47472
+     3)   H                 0.0000181514                                0.47472
+
+
+
+ =======================================
+ M U L L I K E N   P O P U L A T I O N S
+ =======================================
+  
+ The survey below gives for each atom:
+ a) the total charge (Z minus electrons)
+ b) the net spin polarization (nr of electrons spin-A minus spin-B)
+ c) for each spin the atomic electron valence density (integrated) per L-value.
+
+ Atom              Charge    Spin density          S         P         D         F
+ ----              ------    ------------       ------    ------    ------    ------
+ 1 O              -0.7645                       1.8658    4.8649    0.0338    0.0000
+ 2 H               0.3823                       0.5355    0.0823    0.0000    0.0000
+ 3 H               0.3823                       0.5355    0.0823    0.0000    0.0000
+
+ Populations of individual BAS functions
+ ----------------------------------------
+ 1 O            0.0005  0.9400  0.9412 -0.0158  0.6017  0.1941  0.4997  0.9738  0.8767  0.8811
+                0.3299  0.2329  0.2750 -0.0204  0.0000  0.0028  0.0237  0.0216  0.0061
+ 2 H            0.0049  0.0910  0.4396  0.0459  0.0048  0.0316
+ 3 H            0.0049  0.0910  0.4396  0.0459  0.0048  0.0316
+
+ Gross Charges per Atom (Z minus electrons)
+ ==========================================
+            -0.7645    0.3823    0.3823
+ Net Total:  0.00000000
+
+
+ Atom-Atom Population Matrix (off-diagonal elements not doubled)
+ ===============================================================
+
+     1 :     6.0789
+     2 :     0.3428    0.3233
+     3 :     0.3428   -0.0483    0.3233
+
+
+
+ =================================================
+ H I R S H F E L D   C H A R G E   A N A L Y S I S
+ =================================================
+  
+ For each fragment: the (numerical) integral of rho(scf) * rho(fragment)/rho(sum-of-fragments)
+ (nuclear charges are included, electrons are counted negative)
+
+ The fragments and their ordering are defined in the early G E O M E T R Y output section.
+ If you use single-atom fragments, this usually implies that all atoms of the same
+ chemical type are grouped together. This may not be the order in which you listed them
+ in the input file!
+
+    1  O                        -0.3310
+    2  H                         0.1655
+    3  H                         0.1655
+
+ Sum of these charges (accuracy NumInt/Tails) =           0.00000573
+
+
+
+ =============================
+ V O R O N O I   C H A R G E S
+ =============================
+  
+ For each atom: the (numerical) integral of the total electronic charge density in its Voronoi cell,
+ i.e. the region of space that is closer to that atom than to any other atom.
+ (cf. Wigner-Seitz cells in crystals)
+
+ Within the Voronoi cell the subintegrals over the atomic sphere and the remaining part are evaluated
+ separately to give the numbers of electrons (negative charge) in these regions.
+ The net total charge in the cell (including the nuclear charge) is also given.
+
+ Values are provided for
+    a) the Initial (sum-of-fragments) density
+    b) the Orthogonalized-Fragments density
+    c) the SCF density
+    d) the Voronoi Deformation Density (VDD): the difference SCF-Initial for the complete atomic cell
+
+
+  Atom                Initial                    OrthFrag                   SCF
+             Sphere RestCell NetTotal   Sphere RestCell NetTotal   Sphere RestCell NetTotal      VDD
+ -----       ------------------------   ------------------------   ------------------------    -----
+    1 O      -2.816   -4.215    0.969   -2.958   -4.285    0.757   -2.837   -4.518    0.646   -0.324
+    2 H      -0.098   -1.386   -0.485   -0.101   -1.278   -0.378   -0.123   -1.200   -0.323    0.162
+    3 H      -0.098   -1.386   -0.485   -0.101   -1.278   -0.378   -0.123   -1.200   -0.323    0.162
+ ---------------------------------------------------------------------------------------------------
+ Total NetCharge:               0.000                      0.000                      0.000    0.000
+ (accuracy NumInt/Tails)
+
+ Remark: the 'NetTotal' Voronoi charges often do not match the Mulliken and/or Hirshfeld charges very
+ well. This is caused by the fact that chemically different atoms are not treated in accordance with
+ their relative sizes. (Voronoi cells are defined by boundary planes halfway between the atoms.)
+ However, the CHANGES in charge, comparing 'Initial' to 'SCF' for instance, do give a fair indication
+ of the flow of charge caused by the relaxation from sum-of-fragments to self-consistency.
+
+ Warning: the absolute accuracy of the VDD charges obtained using the Fuzzy Cells (Becke) integration
+ scheme is much poorer than the one obtained with an 'equivalent' Voronoi integration grid. 
+
+
+
+ =================================================================
+ M U L T I P O L E   D E R I V E D   C H A R G E   A N A L Y S I S
+ =================================================================
+
+ This charge analysis uses the atomic multipoles (obtained from the fitted density) up to some level X,
+ and reconstructs these multipoles exactly (up to level X) by distributing charges over all atoms.
+ This is achieved by using Lagrange multipliers and a weight function to keep the multipoles local.
+
+ Dummy atoms can be included (by setting INCDUM in MDC-block to 1) to obtain a fractional charge.
+ This is generally useful and necessary only for small symmetrical molecules, when there are not
+ enough degrees of freedom to reconstruct the multipoles.
+
+ Since the atomic multipoles are reconstructed up to level X,
+ the molecular multipoles are represented also up to level X.
+ The recommended level is to reconstruct up to quadrupole : -> MDC-q charges.
+
+ See: M. Swart, P.Th. van Duijnen, J.G. Snijders, J.Comput.Chem., (2001), p. 79-88.
+
+ ------------------------------------------------------------- 
+ Atomic electronic multipole moments from SCF equations (a.u.)
+ ------------------------------------------------------------- 
+
+   atom        charge        dip-x     dip-y     dip-z      quad-xx   quad-xy   quad-xz   quad-yy   quad-yz   quad-zz
+ --------------------------------------------------------------------------------------------------------------------
+    1 O     -0.234691     0.000000 -0.000000  0.489835    -1.026443  0.000000  0.000000  0.914331  0.000000  0.112113
+    2 H      0.117346    -0.000000  0.089096  0.057974    -0.164766  0.000000  0.000000  0.135875  0.064444  0.028891
+    3 H      0.117346     0.000000 -0.089096  0.057974    -0.164766 -0.000000  0.000000  0.135875 -0.064444  0.028891
+
+ --------------------------------------- 
+ Multipole derived atomic charges (a.u.)
+ --------------------------------------- 
+
+ The MDC-m charges are just the Monopole terms in the multipole expansion, while for the MDC-d charges
+ also the Dipoles are reconstructed. The usually preferred charges are the MDC-q charges.
+ These reconstruct the Monopoles, Dipoles and Quadrupoles (both atomic AND molecular).
+
+        Atom    Level:     MDC-m        MDC-d        MDC-q
+ ---------------------------------------------------------
+     1     O           -0.234691    -0.762520    -0.788077
+     2     H            0.117346     0.381260     0.394039
+     3     H            0.117346     0.381260     0.394039
+
+ ------------------------------------------------ 
+ Average absolute deviations in atomic multipoles
+ ------------------------------------------------ 
+
+ Stated here are the average differences between the atomic multipoles
+ and the reconstructed atomic multipoles (from the distributed charges).
+ If these values are not zero, this means there are not enough degrees of freedom,
+ to be able to reconstruct the atomic multipoles. (This usually happens only
+ for small and/or highly symmetric molecules). If this is the case, one could add
+ dummy atoms as extra point charges (and setting INCDUM in MDC-block to 1).
+
+ Level:                                 MDC-d        MDC-q
+ ---------------------------------------------------------
+ Charge   (a.u.)                       0.0000       0.0000
+ Dipole   (Debye)                      0.0000       0.1652
+ Quad.    (a.u.)                       0.1123       0.0331
+
+ --------------------------------------- 
+ Represented molecular multipole moments
+ --------------------------------------- 
+
+ Given here are the Molecular multipole moments from the atomic charges, and from the Fit Density.
+ Note that the atomic charges represent the latter, NOT the ones from the Exact density.
+
+            Q (a.u.)             Dipole moment (Debye)                                          Quadrupole moment (a.u.)
+                                 x         y         z              xx        xy        xz        yy        yz        zz
+------------------------------------------------------------------------------------------------------------------------
+MDC-m         0.0000        0.0000   -0.0000    0.6846         -0.2877    0.0000    0.0000    0.4472   -0.0000   -0.1595
+MDC-d         0.0000        0.0000   -0.0000    2.2244         -0.9346    0.0000    0.0000    1.4529   -0.0000   -0.5183
+MDC-q         0.0000        0.0000   -0.0000    2.2989         -0.9660    0.0000    0.0000    1.5016   -0.0000   -0.5356
+ 
+Fit.Dens.     0.0000        0.0000   -0.0000    2.2244         -1.7826   -0.0000    0.0000    2.2666   -0.0000   -0.4840
+
+
+
+ =============
+ Dipole Moment  ***  (Debye)  ***
+ =============
+  
+ Vector   :         0.00000000      0.00000000      2.22514603
+ Magnitude:         2.22514603
+
+ This molecular dipole moment is calculated with analytic integration
+
+
+
+ =========================================
+ Quadrupole Moment (Buckingham convention)  ***  (a.u.)  ***
+ =========================================
+  
+      quad-xx        quad-xy        quad-xz        quad-yy        quad-yz        quad-zz
+     -1.78398152     0.00000000     0.00000000     2.26803606     0.00000000    -0.48405454
+
+ This molecular quadrupole moment is calculated with analytic integration
+1
+
+
+
+ =======================================================
+ S F O   P O P U L A T I O N S ,   M O   A N A L Y S I S
+ =======================================================
+  
+ A Mulliken population analysis is performed on (input-)selected MOs. All populations refer to SFOs.
+ BAS populations may have been printed directly after the SCF part.
+
+
+                                       === A1 ===
+
+
+ SFO contributions (%) per orbital
+ (multiplication by the orbital occupation yields the SFO Gross Populations)
+
+ Orb.:        1      2      3      4      5      6
+ occup:     2.00   2.00   0.00   0.00   0.00   0.00
+ CF+SFO     ----   ----   ----   ----   ----   ----
+ ------
+      2:   82.96  10.47   1.10   4.66   5.60  -0.88
+      3:    0.09  -0.22  -1.78  -4.90 -17.58  -7.56
+      5:    4.05  78.48   2.01  11.84  -1.60   3.95
+      6:   -0.02   0.26   0.92  -5.86  98.53  -1.74
+      8:    0.02   0.20   0.00  -0.01   0.12   2.61
+      9:    0.19   0.07   0.21   0.89  -1.15   4.28
+     10:   12.26   6.24  44.51  35.66   0.64   5.93
+     11:    0.19   2.13  48.86  49.90  -1.59   0.14
+     12:   -1.17   0.72  -0.36   2.41  -3.45   4.21
+     13:    0.96   0.20   2.91   5.27  -5.01  59.46
+     14:    0.46   1.46   1.68   0.40  25.99  30.10
+
+
+ Summation over all MOs, multiplied by occupation: Total SFO Gross Populations in this Irrep
+ ===========================================================================================
+
+     0.00    1.87   -0.00   -0.00    1.65    0.00    0.00    0.00    0.01    0.37    0.05   -0.01
+     0.02    0.04
+
+
+                                       === A2 ===
+
+
+ SFO contributions (%) per orbital
+ (multiplication by the orbital occupation yields the SFO Gross Populations)
+
+ Orb.:        1      2
+ occup:     0.00   0.00
+ CF+SFO     ----   ----
+ ------
+      1:   12.09  87.91
+      2:   87.91  12.09
+
+
+ Summation over all MOs, multiplied by occupation: Total SFO Gross Populations in this Irrep
+ ===========================================================================================
+
+     0.00    0.00
+
+
+                                       === B1 ===
+
+
+ SFO contributions (%) per orbital
+ (multiplication by the orbital occupation yields the SFO Gross Populations)
+
+ Orb.:        1      2      3      4      5
+ occup:     2.00   0.00   0.00   0.00   0.00
+ CF+SFO     ----   ----   ----   ----   ----
+ ------
+      1:   94.97   1.72   4.32  -1.02   0.01
+      2:    0.30  86.12  11.27   2.32  -0.00
+      3:    0.00   0.02  -0.01   0.14  99.85
+      4:    0.14  -0.01  18.96  80.88   0.02
+      5:    4.59  12.15  65.47  17.68   0.12
+
+
+ Summation over all MOs, multiplied by occupation: Total SFO Gross Populations in this Irrep
+ ===========================================================================================
+
+     1.90    0.01    0.00    0.00    0.09
+
+
+                                       === B2 ===
+
+
+ SFO contributions (%) per orbital
+ (multiplication by the orbital occupation yields the SFO Gross Populations)
+
+ Orb.:        1      2      3      4      5
+ occup:     2.00   0.00   0.00   0.00   0.00
+ CF+SFO     ----   ----   ----   ----   ----
+ ------
+      1:   66.00   7.59  24.75  -4.02   3.82
+      2:   -0.77 -15.78  -0.86 137.32   9.05
+      3:   -0.05   0.41  -0.81   2.21   0.32
+      4:    1.08  -0.02   1.22  -3.48  -0.52
+      5:   27.38  81.17  20.93 -56.19  -2.20
+      6:    4.63  22.08  50.81  27.88   0.10
+      7:    1.16   4.43  -2.85 -11.33  -0.66
+      8:   -0.67  -0.21   0.60  16.74  25.59
+      9:    1.24   0.33   6.21  -9.13  64.51
+
+
+ Summation over all MOs, multiplied by occupation: Total SFO Gross Populations in this Irrep
+ ===========================================================================================
+
+     1.32   -0.02   -0.00    0.02    0.55    0.09    0.02   -0.01    0.02
+
+
+
+ List of all MOs, ordered by energy, with the most significant SFO gross populations
+ ===================================================================================
+
+ Each percentage contribution in the table below corresponds to the indicated SFO.
+ In general, a SFO may be a linear combination of several Fragment Orbitals on the same,
+ or on symmetry-related Fragments. Only the first 'member' of such a combination is
+ specified here. A full definition of all SFOs is given in an earlier part of the output.
+ The numbering of the SFOs in this table does NOT include the Core Orbitals, and starts
+ from one for each symmetry representation, as in the SFO definition list earlier.
+
+       E(eV)  Occ       MO           %     SFO (first member)   E(eV)  Occ   Fragment
+ -------------------------------------------------------------------------------------
+
+     -25.401  2.00     1 A1        82.96%     1 S             -24.143  2.00     1 O
+                                   12.26%     1 S              -6.626  1.00     2 H
+                                    4.05%     1 P:z            -9.205  1.33     1 O
+                                   -1.17%     3 S              41.232  0.00     2 H
+     -13.092  2.00     1 B2        66.00%     1 P:y            -9.205  1.33     1 O
+                                   27.38%     1 S              -6.626  1.00     2 H
+                                    4.63%     2 S               2.536  0.00     2 H
+                                    1.24%     1 P:z            10.872  0.00     2 H
+                                    1.16%     3 S              41.232  0.00     2 H
+                                    1.08%     1 D:yz           28.863  0.00     1 O
+      -9.678  2.00     2 A1        78.48%     1 P:z            -9.205  1.33     1 O
+                                   10.47%     1 S             -24.143  2.00     1 O
+                                    6.24%     1 S              -6.626  1.00     2 H
+                                    2.13%     2 S               2.536  0.00     2 H
+                                    1.46%     1 P:z            10.872  0.00     2 H
+      -7.508  2.00     1 B1        94.97%     1 P:x            -9.205  1.33     1 O
+                                    4.59%     1 P:x            10.872  0.00     2 H
+      -0.317  0.00     3 A1        48.86%     2 S               2.536  0.00     2 H
+                                   44.51%     1 S              -6.626  1.00     2 H
+                                    2.91%     1 P:y            10.872  0.00     2 H
+                                    2.01%     1 P:z            -9.205  1.33     1 O
+                                   -1.78%     2 S              24.446  0.00     1 O
+                                    1.68%     1 P:z            10.872  0.00     2 H
+                                    1.10%     1 S             -24.143  2.00     1 O
+       1.757  0.00     2 B2        81.17%     1 S              -6.626  1.00     2 H
+                                   22.08%     2 S               2.536  0.00     2 H
+                                  -15.78%     2 P:y             9.644  0.00     1 O
+                                    7.59%     1 P:y            -9.205  1.33     1 O
+                                    4.43%     3 S              41.232  0.00     2 H
+1
+
+
+
+ ===========================
+ B O N D I N G   E N E R G Y  ***  (decomposition)  ***
+ ===========================
+  
+*** IMPORTANT NOTE ***
+
+The bond energy is computed as an energy difference between molecule and
+fragments. In particular when the fragments are single atoms, they are usually
+computed as SPHERICALLY SYMMETRIC and SPIN-RESTRICTED. Obviously, this usually
+does NOT represent the true atomic groundstate.
+
+To obtain the 'real' bond energy, (atomic) correction terms must be applied
+for the true (multiplet) fragment ground state. See ref: E.J.Baerends,
+V.Branchadell, M.Sodupe, Chem.Phys.Lett.265 (1997) 481
+
+General theoretical background on the bond energy decomposition scheme used
+here (Morokuma-Ziegler) can be found in the review paper:
+F.M. Bickelhaupt and E.J. Baerends,
+"Kohn-Sham Density Functional Theory: Predicting and Understanding Chemistry"
+In: Rev. Comput. Chem.; Lipkowitz, K. B. and Boyd, D. B., Eds.;
+Wiley-VCH: New York, 2000, Vol. 15, 1-86.
+
+Symbols used in the Bickelhaupt-Baerends (BB) paper are given below to make
+the direct connection to that paper, where detailed explanations can be found
+on the meaning of the various terms.
+
+
+                                                   hartree              eV         kcal/mol           kJ/mol
+                                      --------------------     -----------       ----------      -----------
+
+Pauli Repulsion
+  Kinetic (Delta T^0):                   3.978483680543915        108.2600          2496.54         10445.51
+  Delta V^Pauli Coulomb:                -2.268305343885266        -61.7237         -1423.38         -5955.43
+  Delta V^Pauli LDA-XC:                 -0.472152515907378        -12.8479          -296.28         -1239.64
+  Delta V^Pauli GGA-Exchange:            0.024349510351108          0.6626            15.28            63.93
+  Delta V^Pauli GGA-Correlation:        -0.007480794866047         -0.2036            -4.69           -19.64
+                                      --------------------     -----------       ----------      -----------
+  Total Pauli Repulsion:                 1.254894536236332         34.1474           787.46          3294.73
+ (Total Pauli Repulsion =
+  Delta E^Pauli in BB paper)
+
+Steric Interaction
+  Pauli Repulsion (Delta E^Pauli):       1.254894536236332         34.1474           787.46          3294.73
+  Electrostatic Interaction:            -0.249328093510949         -6.7846          -156.46          -654.61
+ (Electrostatic Interaction =
+  Delta V_elstat in the BB paper)
+                                      --------------------     -----------       ----------      -----------
+  Total Steric Interaction:              1.005566442725383         27.3629           631.00          2640.11
+ (Total Steric Interaction =
+  Delta E^0 in the BB paper)
+
+Orbital Interactions
+  A1:                                   -0.656377621548811        -17.8609          -411.88         -1723.32
+  A2:                                    0.000000000000000          0.0000             0.00             0.00
+  B1:                                   -0.221794925327614         -6.0353          -139.18          -582.32
+  B2:                                   -0.641563570148735        -17.4578          -402.59         -1684.42
+                                      --------------------     -----------       ----------      -----------
+  Total Orbital Interactions:           -1.520094014174715        -41.3639          -953.87         -3991.01
+
+Alternative Decomposition Orb.Int.
+  Kinetic:                              -3.545018298331779        -96.4649         -2224.53         -9307.44
+  Coulomb:                               2.020959638390783         54.9931          1268.17          5306.03
+  XC:                                    0.003964645766281          0.1079             2.49            10.41
+                                      --------------------     -----------       ----------      -----------
+  Total Orbital Interactions:           -1.520094014174715        -41.3639          -953.87         -3991.01
+
+  Residu (E=Steric+OrbInt+Res):         -0.000013619781812         -0.0004            -0.01            -0.04
+
+
+  Solvation Energy (el):                -0.012032209479737         -0.3274            -7.55           -31.59
+
+Post-SCF Solvation Energies
+  Solvation Energy (cd):                 0.000000000000000          0.0000             0.00             0.00
+
+Total Bonding Energy:                   -0.526573400710881        -14.3288          -330.43         -1382.52
+
+
+Summary of Bonding Energy (energy terms are taken from the energy decomposition above)
+======================================================================================
+
+  Electrostatic Energy:                 -0.249328093510949         -6.7846          -156.46          -654.61
+  Kinetic Energy:                        0.433465382212137         11.7952           272.00          1138.06
+  Coulomb (Steric+OrbInt) Energy:       -0.247359325276296         -6.7310          -155.22          -649.44
+  XC Energy:                            -0.451319154656036        -12.2810          -283.21         -1184.94
+  Solvation:                            -0.012032209479737         -0.3274            -7.55           -31.59
+                                      --------------------     -----------       ----------      -----------
+  Total Bonding Energy:                 -0.526573400710881        -14.3288          -330.43         -1382.52
+
+
+Correction terms (incorporated in energies above; only for test purposes):
+
+1. Indication of fit-quality: 1st-order fit-correction used in the energy (hartree):  -0.0000172075
+2. Electrostatic (Fit correction):   0.0000000000
+
+Scaled ZORA energy correction, not included in bonding energy (hartree):           -0.0000051376
+ NOTE: This scaled ZORA energy correction should only be used to compare two calculations
+ in which the only difference in the calculation is the electron configuration.
+ Then the difference in energy of this term should be added to the difference in energy of
+ the two electron configurations.
+ This term should not be used otherwise.
+ In practice it is useful only for core excitation energy calculations.
+
+
+
+ =========================================
+ F R A G M E N T   E N E R G Y   T E R M S  ***  (summed over all fragments)  ***
+ =========================================
+  
+
+The energy terms below are (parts of) the Total Energy of the fragments from which the molecule
+ is built.
+
+Exchange and Correlation
+  Exchange LDA:                         -7.633518963201515       -207.7186         -4790.11        -20041.80
+  Exchange GGA:                         -0.912275928304036        -24.8243          -572.46         -2395.18
+  Correlation LDA:                      -0.628470454894117        -17.1016          -394.37         -1650.05
+  Correlation GGA:                       0.320103232255152          8.7105           200.87           840.43
+                                      --------------------     -----------       ----------      -----------
+  Total XC:                             -8.854162114144517       -240.9340         -5556.07        -23246.60
+
+
+
+ =======================================================================
+ Electrostatic potential at the Nuclei due to electrons and other nuclei
+ =======================================================================
+  
+         Atom                  Potential
+         ----                  ---------
+     1)   O                  22.33089450
+     2)   H                   0.97558237
+     3)   H                   0.97558237
+ 
+ 
+ ========================
+ No memory problems found
+ ========================
+ 
+ Maximum number of active allocate calls:         746
+ 
+ *******************************************************************************
+
+                             A D F   E X I T
+ NORMAL TERMINATION
+
+
+
+ =================
+ Timing Statistics
+ =================
+  
+ Total Used :                     CPU=        8.56      System=        0.69     Elapsed=       10.13
+
+ Calls  Section                     ( Mean, Percentage )
+ ---------------------------------------------------------------------------------------------------
+     3  ><      ................      0.00    0.02             0.00    0.00             0.00    0.06
+     1  INIT    ................      0.49    5.76             0.05    7.87             0.56    5.57
+     1  GEOMET  ................      0.04    0.48             0.01    1.21             0.06    0.64
+     1  FRAGM   ................      0.01    0.15             0.01    0.75             0.03    0.29
+     1  INPUTA  ................      0.00    0.00             0.00    0.06             0.00    0.00
+     1  ATDEN   ................      0.01    0.07             0.00    0.35             0.01    0.08
+     4  MAINSY  ................      0.03    1.57             0.00    0.64             0.04    1.63
+     4  SYMFIT  ................      0.00    0.05             0.00    0.03             0.00    0.05
+     4  CORORT  ................      0.00    0.20             0.00    0.01             0.00    0.17
+     4  SYMORB  ................      0.01    0.24             0.00    0.00             0.01    0.22
+     4  CLSMAT  ................      0.01    0.65             0.00    0.02             0.01    0.57
+     4  ORTHON  ................      0.01    0.30             0.00    0.00             0.01    0.26
+     4  GENPT   ................      0.06    2.88             0.00    0.00             0.06    2.54
+     4  PTBAS   ................      0.03    1.40             0.00    0.00             0.03    1.23
+    39  FOCKY   ................      0.15   70.05             0.01   76.02             0.18   71.17
+    39  FOCKTR  ................      0.00    0.60             0.00    0.22             0.00    0.52
+    39  SDIIS   ................      0.00    1.90             0.00    0.72             0.00    1.85
+     4  TOTEN   ................      0.19    8.79             0.01    8.19             0.21    8.47
+     4  POPAN   ................      0.00    0.11             0.00    0.34             0.01    0.22
+     4  DEBYE   ................      0.00    0.07             0.00    0.17             0.00    0.07
+     4  INPUTE  ................      0.00    0.02             0.00    0.05             0.00    0.02
+     4  SYMORE  ................      0.00    0.07             0.00    0.00             0.00    0.06
+     7  ELNRGY  ................      0.03    2.62             0.00    1.14             0.03    2.31
+     3  ENGRAD  ................      0.00    0.07             0.00    0.00             0.00    0.06
+     1  COREPS  ................      0.11    1.26             0.01    1.62             0.13    1.32
+     1  METS    ................      0.00    0.00             0.00    0.18             0.00    0.01
+     1  CETS    ................      0.00    0.02             0.00    0.38             0.00    0.04
+     1  POPUL   ................      0.01    0.08             0.00    0.00             0.01    0.08
+     1  EXIT PROCEDURE .........      0.05    0.54             0.00    0.01             0.05    0.46
+
+
+ Currently Open Files (EXIT00)
+ ====================
+
+ Unit    Access Format  Status   Type       Ident (file)
+ -------------------------------------------------------
+   3      SEQ    FORM   TRANSP  NORMAL      LOGFILE
+                                          ( logfile )
+
+
+ Buffered I/O statistics
+ =======================
+ Memory available:                     67108864
+ Number of records fitting in memory:     16131
+ Input :   0.7% of                       105260  *4k bytes
+ Output:  16.0% of                         4181  *4k bytes
+ Records from serial files evicted:           0
+                    others evicted:           0
+ Hash table lookups:     279063 with          0 conflicts (  0.00%)
+
+
+ Parallel Execution: Process Information
+ ==============================================================================
+ Rank   Node Name                              NodeID   MyNodeRank  NodeMaster
+    0   chiral-7                                  0          0          0
+    1   chiral-7                                  0          1         -1
+    2   chiral-7                                  0          2         -1
+    3   chiral-7                                  0          3         -1
+    4   chiral-7                                  0          4         -1
+    5   chiral-7                                  0          5         -1
+    6   chiral-7                                  0          6         -1
+    7   chiral-7                                  0          7         -1
+    8   chiral-7                                  0          8         -1
+    9   chiral-7                                  0          9         -1
+   10   chiral-7                                  0         10         -1
+   11   chiral-7                                  0         11         -1
+   12   chiral-7                                  0         12         -1
+   13   chiral-7                                  0         13         -1
+   14   chiral-7                                  0         14         -1
+   15   chiral-7                                  0         15         -1
+   16   chiral-7                                  0         16         -1
+   17   chiral-7                                  0         17         -1
+   18   chiral-7                                  0         18         -1
+   19   chiral-7                                  0         19         -1
+   20   chiral-7                                  0         20         -1
+   21   chiral-7                                  0         21         -1
+   22   chiral-7                                  0         22         -1
+   23   chiral-7                                  0         23         -1
+   24   chiral-7                                  0         24         -1
+   25   chiral-7                                  0         25         -1
+   26   chiral-7                                  0         26         -1
+   27   chiral-7                                  0         27         -1
+   28   chiral-7                                  0         28         -1
+   29   chiral-7                                  0         29         -1
+   30   chiral-7                                  0         30         -1
+   31   chiral-7                                  0         31         -1
+   32   chiral-7                                  0         32         -1
+   33   chiral-7                                  0         33         -1
+   34   chiral-7                                  0         34         -1
+   35   chiral-7                                  0         35         -1
+   36   chiral-7                                  0         36         -1
+   37   chiral-7                                  0         37         -1
+   38   chiral-7                                  0         38         -1
+   39   chiral-7                                  0         39         -1
+ ==============================================================================
+
+
+May use up to 61424MB of RAM as shared memory on node 0
+
+TITLE water
+
+ATOMS
+1 O       0.032652680000       0.219333380000       0.000000000000     R=1.72
+2 H      -0.755733080000      -0.379898640000       0.000000000000     R=1.30
+3 H       0.810300920000      -0.393768850000       0.000000000000     R=1.30
+END
+
+GUIBONDS
+1 2 1 1.0
+2 3 1 1.0
+END
+
+SOLVATION
+    Surf Delley
+    Div  ndiv=4
+    Solvent name=CRS cav0=0.0 cav1=0.0
+    Charged method=CONJ conv=1.0E-06 iter=300 corr
+    C-Mat EXACT
+    SCF VAR ALL
+    CSMRSP
+END
+
+XC
+GGA Becke Perdew
+END
+
+RELATIVISTIC Scalar ZORA
+
+RESTART GASPHASE.t21
+
+SCF
+iterations 50
+mixing 0.2
+diis
+END
+
+BeckeGrid
+    Quality Good
+End
+
+ZlmFit
+    Quality Normal
+End
+
+ALLPOINTS
+NOPRINT LOGFILE
+
+Fragments
+H t21.H
+O t21.O
+End
+end input
+
+ *******************************************************************************
+ *                                                                             *
+ *  -------------------------------------                                      *
+ *   Amsterdam Density Functional  (ADF)         2017                          *
+ *  -------------------------------------                                      *
+ *                                               r62318 2017-11-16             *
+ *                                                                             *
+ *                                                                             *
+ *                              =================                              *
+ *                              |               |                              *
+ *                              |     A D F     |                              *
+ *                              |               |                              *
+ *                              =================                              *
+ *                                                                             *
+ *                                                                             *
+ *   Online information and documentation:  https://www.scm.com/support/       *
+ *   E-mail:  support@scm.com   info@scm.com                                   *
+ *                                                                             *
+ *   Scientific publications using ADF results must be properly referenced     *
+ *   See the User Manuals (or the web site) for recommended citations          *
+ *   The terms and conditions of the End User License Agreement apply to       *
+ *   the use of ADF, https://www.scm.com/license-terms/                        *
+ *                                                                             *
+ ***********************  x86_64_linux_intel / openmpi  ************************
+ 
+ Licensed to: Dr. Enrique Batista / Los Alamos National Lab (LANL) / Los Alamos / NM / USA
+ SCM User ID: u11537
+  
+ ADF 2017  RunTime: Mar18-2019 15:51:51  Nodes: 1  Procs: 40
+
+ Temporary files are created in /scratch/anwesak/kid_0.QtXsTj
+
+
+Communication costs MPI_COMM_WORLD:      4.807 usec per message,   0.0608 usec per 8-byte item
+Communication costs for intra-node:      4.899 usec per message,   0.0605 usec per 8-byte item
+
+ water
+
+
+
+ ===========================
+ A T T A C H E D   F I L E S
+ ===========================
+  
+ Restart:
+         file : GASPHASE.t21
+         jobid: ADF 2017  RunTime: Mar18-2019 15:51:38  Nodes: 1  Procs: 40
+         title: water
+
+
+
+ ===============================
+ M O D E L   P A R A M E T E R S
+ ===============================
+  
+ DENSITY FUNCTIONAL POTENTIAL (scf)
+    LDA:                               VWN                                      
+    Gradient Corrections:              Becke88 Perdew86                        == Not Default ==
+
+ SPIN  (restricted / unrestr.)
+    Molecule:                          Restricted                               
+    Fragments:                         Restricted                               
+
+ OTHER ASPECTS
+    Relativistic Corrections:          scalar (ZORA,MAPA)                      == Not Default ==
+
+    Nuclear Charge Density Model:      Point Charge Nuclei                      
+    Core Treatment:                    Frozen Orbital(s)                        
+
+    Hyperfine or Zeeman Interaction:   ---                                      
+
+ SOLVATION
+-------------------------------------------
+
+  The Delley construction of COSMO surface surface is calculated
+
+       Division Level for Surface Triangles (NDIV)                  4
+       Final Division Level for Triangles (NFDIV)                   1
+       Radius of the Solvent (RSOL)                           1.30000 angstr
+  Dielectric Constant (EPSL)                                 -1.00000
+
+       COSMO equation is solved iteratively-               conjugate-gradient
+
+       Maximun of Iterations for Charges (NCIX)                   300
+       Criterion for Charge convergence (CCNV)                1.0E-06
+
+  Correction for outlying charge applied
+
+  COSMO charges included variationally in SCF
+
+       COSMO included at every SCF cycle
+
+  Geometry-dependent empirical factor                         0.00000
+
+  C-Matrix calculated in cspmtx
+
+  In cspmtx, C-Matrix calculated using exact density
+
+-------------------------------------------
+
+
+
+ Fragment File(s)
+ ----------------
+ O:
+         file : t21.O
+         jobid: ADF 2017  RunTime: Mar18-2019 15:51:50  Nodes: 1  Procs: 1
+         title: Oxygen (TZP, 1s frozen)
+ H:
+         file : t21.H
+         jobid: ADF 2017  RunTime: Mar18-2019 15:51:49  Nodes: 1  Procs: 1
+         title: Hydrogen (TZP)
+
+
+
+                                        ************************************
+                                        *  R U N   T Y P E : SINGLE POINT  *
+                                        ************************************
+  
+
+
+
+ ===============
+ G E O M E T R Y  ***  Planar Molecule  ***
+ ===============
+  
+
+ *** CARTESIAN ATOMIC COORDINATES HAVE BEEN READ FROM THE RESTART FILE ***
+
+ ATOMS
+ =====                            X Y Z                    CHARGE                     RADIUS
+                                (Angstrom)             Nucl     +Core       At.Mass (Angstrom)
+                       --------------------------    ----------------       ------- ----------
+    1  O               0.0000    0.0000   -0.2197      8.00      6.00       15.9949    1.7200
+    2  H               0.0000    0.7645    0.3876      1.00      1.00        1.0078    1.3000
+    3  H               0.0000   -0.7645    0.3876      1.00      1.00        1.0078    1.3000
+
+
+ FRAGMENTS
+ =========                                     Atoms in this Fragment     Cart. coord.s (Angstrom)
+                                               -------------------------------------------------------
+    1  O                                                 1  O            0.0000    0.0000   -0.2197
+    2  H                                                 2  H            0.0000    0.7645    0.3876
+    3  H                                                 3  H            0.0000   -0.7645    0.3876
+
+
+ Interatomic Distance Matrix (Angstrom)
+ --------------------------------------
+
+   1)     0.000
+   2)     0.976   0.000
+   3)     0.976   1.529   0.000
+
+ Min. Distance =    0.9764
+ Max. Distance =    1.5291
+
+
+
+ =====================================
+ S Y M M E T R Y ,   E L E C T R O N S
+ =====================================
+  
+ Symmetry: C(2V)
+
+ Irreducible Representations, including subspecies
+ -------------------------------------------------
+ A1
+ A2
+ B1
+ B2
+
+
+ Configuration of Valence Electrons
+ ==================================
+ ( determined in the SCF procedure )
+
+ Total:   8
+
+ Net Charge: 0 (Nuclei minus Electrons)
+
+ Aufbau principle for MO occupations will be applied through SCF cycle no.      30
+ Thereafter, the program will assign electrons to MOs that are spatially
+ similar to the occupied MOs in a "reference" cycle ("KeepOrbitals").
+ The reference cycle is always the PREVIOUS cycle: it will evolve with
+ the SCF procedure.
+1
+ ***************************************************************************************************
+
+
+
+                                      ****************************************
+                                      *  B U I L D : (Fragments, Functions)  *
+                                      ****************************************
+  
+
+
+
+ =======
+ S F O s  ***  (Symmetrized Fragment Orbitals)  ***
+ =======
+  
+ SFOs are linear combinations of (valence) Fragment Orbitals (FOs), such that the SFOs transform as the
+ irreducible representations of the (molecular) symmetry group. Each SFO is therefore characterized by
+ an irrep of the molecule and by a few (or only one) generating FOs.
+ The SFOs constitute a symmetry-adapted basis for the Fock matrix. The MO eigenvector coefficients in
+ this basis provide a direct interpretation of the MOs in terms of Frontier Orbital Theory.
+
+ The SFOs are combined with auxiliary Core Functions (CFs) to ensure orthogonalization on the (frozen)
+ Core Orbitals (COs). The Core-orthogonalized SFOs (CSFOs) constitute the true Fock basis.
+
+ The FOs, and hence also the (C)SFOs are combinations of the elementary basis functions (BAS). The basis
+ functions that participate in the description of the SFOs depend on the irrep. The indices of the
+ involved functions are printed below for each irrep.
+ (The complete list of primitive basis functions is printed in another section)
+
+ Total nr. of (C)SFOs (summation over all irreps) :    29
+
+ NOTE: a (C)SFO that is defined as a combination of more than one FO is usually NOT normalized.
+
+
+
+                                       === A1 ===
+ Nr. of SFOs :   13
+ Cartesian basis functions that participate in this irrep (total number =    20) :
+      1     2     3     4     7    10    13    19    14    17
+     20    26    21    27    22    28    25    31    24    30
+
+    SFO  (index         Fragment          Generating    Expansion in Fragment Orbitals
+  indx  incl.CFs)   Occup   Orb.Energy   FragmentType  Coeff.   Orbital     on Fragment
+ --------------------------------------------------------------------------------------
+     1       2      2.000      -0.887 au  O             1.00      1 S               1
+                        (     -24.143 eV)
+     2       3       --         0.898 au  O             1.00      2 S               1
+                        (      24.446 eV)
+     3       4       --        29.623 au  O             1.00      3 S               1
+                        (     806.096 eV)
+     4       5      1.333      -0.338 au  O             1.00      1 P:z             1
+                        (      -9.205 eV)
+     5       6       --         0.354 au  O             1.00      2 P:z             1
+                        (       9.644 eV)
+     6       7       --         3.831 au  O             1.00      3 P:z             1
+                        (     104.234 eV)
+     7       8       --         1.061 au  O             1.00      1 D:z2            1
+                        (      28.863 eV)
+     8       9       --         1.061 au  O             1.00      1 D:x2-y2         1
+                        (      28.863 eV)
+     9      10      1.000      -0.244 au  H             0.71      1 S               2
+                        (      -6.626 eV)               0.71      1 S               3
+    10      11       --         0.093 au  H             0.71      2 S               2
+                        (       2.536 eV)               0.71      2 S               3
+    11      12       --         1.515 au  H             0.71      3 S               2
+                        (      41.232 eV)               0.71      3 S               3
+    12      13       --         0.400 au  H             0.71      1 P:y             2
+                        (      10.872 eV)              -0.71      1 P:y             3
+    13      14       --         0.400 au  H             0.71      1 P:z             2
+                        (      10.872 eV)               0.71      1 P:z             3
+
+
+
+                                       === A2 ===
+ Nr. of SFOs :    2
+ Cartesian basis functions that participate in this irrep (total number =     3) :
+     15    23    29
+
+    SFO  (index         Fragment          Generating    Expansion in Fragment Orbitals
+  indx  incl.CFs)   Occup   Orb.Energy   FragmentType  Coeff.   Orbital     on Fragment
+ --------------------------------------------------------------------------------------
+     1       1       --         1.061 au  O             1.00      1 D:xy            1
+                        (      28.863 eV)
+     2       2       --         0.400 au  H             0.71      1 P:x             2
+                        (      10.872 eV)              -0.71      1 P:x             3
+
+
+
+                                       === B1 ===
+ Nr. of SFOs :    5
+ Cartesian basis functions that participate in this irrep (total number =     6) :
+      5     8    11    16    23    29
+
+    SFO  (index         Fragment          Generating    Expansion in Fragment Orbitals
+  indx  incl.CFs)   Occup   Orb.Energy   FragmentType  Coeff.   Orbital     on Fragment
+ --------------------------------------------------------------------------------------
+     1       1      1.333      -0.338 au  O             1.00      1 P:x             1
+                        (      -9.205 eV)
+     2       2       --         0.354 au  O             1.00      2 P:x             1
+                        (       9.644 eV)
+     3       3       --         3.831 au  O             1.00      3 P:x             1
+                        (     104.234 eV)
+     4       4       --         1.061 au  O             1.00      1 D:xz            1
+                        (      28.863 eV)
+     5       5       --         0.400 au  H             0.71      1 P:x             2
+                        (      10.872 eV)               0.71      1 P:x             3
+
+
+
+                                       === B2 ===
+ Nr. of SFOs :    9
+ Cartesian basis functions that participate in this irrep (total number =    14) :
+      6     9    12    18    20    26    21    27    22    28
+     25    31    24    30
+
+    SFO  (index         Fragment          Generating    Expansion in Fragment Orbitals
+  indx  incl.CFs)   Occup   Orb.Energy   FragmentType  Coeff.   Orbital     on Fragment
+ --------------------------------------------------------------------------------------
+     1       1      1.333      -0.338 au  O             1.00      1 P:y             1
+                        (      -9.205 eV)
+     2       2       --         0.354 au  O             1.00      2 P:y             1
+                        (       9.644 eV)
+     3       3       --         3.831 au  O             1.00      3 P:y             1
+                        (     104.234 eV)
+     4       4       --         1.061 au  O             1.00      1 D:yz            1
+                        (      28.863 eV)
+     5       5      1.000      -0.244 au  H             0.71      1 S               2
+                        (      -6.626 eV)              -0.71      1 S               3
+     6       6       --         0.093 au  H             0.71      2 S               2
+                        (       2.536 eV)              -0.71      2 S               3
+     7       7       --         1.515 au  H             0.71      3 S               2
+                        (      41.232 eV)              -0.71      3 S               3
+     8       8       --         0.400 au  H             0.71      1 P:y             2
+                        (      10.872 eV)               0.71      1 P:y             3
+     9       9       --         0.400 au  H             0.71      1 P:z             2
+                        (      10.872 eV)              -0.71      1 P:z             3
+
+
+
+ ================================
+ (Slater-type)  F U N C T I O N S  ***  (Basis and Fit)  ***
+ ================================
+  
+
+ Atom Type    1  (O)
+ ==============
+
+ Valence Basis Sets:   8
+ -----------------------
+   1 S    7.360000
+   2 S    1.720000
+   2 S    2.880000
+   2 S    7.580000
+   2 P    1.120000
+   2 P    2.080000
+   2 P    4.080000
+   3 D    2.000000
+
+ Frozen Core Shells
+ ------------------
+    S:  1
+
+ Atom Type    2  (H)
+ ==============
+
+ Valence Basis Sets:   4
+ -----------------------
+   1 S    0.690000
+   1 S    0.920000
+   1 S    1.580000
+   2 P    1.250000
+
+
+ BAS: List of all Elementary Cartesian Basis Functions
+ =====================================================
+
+ The numbering in the list below (to the right of the function characteristics) is referred
+ to in print-outs of MO eigenvectors and Mulliken populations in the BAS representation
+ (as contrasted to the SFO representation).
+
+ Notes:
+ 1. The functions are characterized by a polynomial prefactor (powers of x,y,z and r) and
+    an exponential decay factor alpha.
+ 2. Since the basis sets are specific for an atom TYPE, the individual functions occur on
+    all atoms of that type.
+ 3. The word 'Core' in the left margin signals that it is a Core Function (CF) : not a
+    degree of freedom in the valence set, but only used to ensure orthogonalization of
+    the other valence basis functions on the frozen Core Orbitals.
+
+
+ (power of) X  Y  Z  R     Alpha  on Atom
+            ==========     =====     ==========
+
+ O                                    1
+                                  ---------------------------------------------------------------------------
+    Core    0  0  0  0     7.360      1
+            0  0  0  1     1.720      2
+            0  0  0  1     2.880      3
+            0  0  0  1     7.580      4
+            1  0  0  0     1.120      5
+            0  1  0  0     1.120      6
+            0  0  1  0     1.120      7
+            1  0  0  0     2.080      8
+            0  1  0  0     2.080      9
+            0  0  1  0     2.080     10
+            1  0  0  0     4.080     11
+            0  1  0  0     4.080     12
+            0  0  1  0     4.080     13
+            2  0  0  0     2.000     14
+            1  1  0  0     2.000     15
+            1  0  1  0     2.000     16
+            0  2  0  0     2.000     17
+            0  1  1  0     2.000     18
+            0  0  2  0     2.000     19
+
+ H                                    2    3
+                                  ---------------------------------------------------------------------------
+            0  0  0  0     0.690     20   26
+            0  0  0  0     0.920     21   27
+            0  0  0  0     1.580     22   28
+            1  0  0  0     1.250     23   29
+            0  1  0  0     1.250     24   30
+            0  0  1  0     1.250     25   31
+
+ Total number of charge fitting functions (nprimf)       182
+ Total number of Cartesian basis functions (naos)         31
+ Total number of Cartesian core functions  (ncos)          1
+
+1
+ ***************************************************************************************************
+
+
+
+                                              ***********************
+                                              *  T E C H N I C A L  *
+                                              ***********************
+  
+
+
+
+ =============================================================
+ P A R A L L E L I Z A T I O N  and  V E C T O R I Z A T I O N
+ =============================================================
+  
+ Nr of parallel processes:                               40
+ Maximum vector length in NumInt loops:                 128
+
+ IO buffersize (Mb):                                     64.000000
+
+
+
+ =====================
+ S C F   U P D A T E S
+ =====================
+  
+ Max. nr. of cycles:                                50
+ Convergence criterion:                              0.0000010000
+   secondary criterion:                              0.0010000000
+
+ Mix parameter (when DIIS does not apply):           0.2000000000
+ Mixed ADIIS+DIIS will be used
+    Max number of expansion vectors:                10
+    Pure ADIIS when Max([F,P]) is above              0.1000000000
+    Pure DIIS when Max([F,P]) is below               0.0010000000
+ Automatic ElectronSmearing (in case of problematic SCF convergence) disabled
+
+
+
+ =================
+ P R E C I S I O N  ***  (General: NumInt, NeglectFunctionTails, ...)  ***
+ =================
+  
+
+ NumInt:           Target precision:                 6.0000000000
+ -------           Initial precision:                6.0000000000
+                   Min. precision (optimization):    6.0000000000
+
+ Neglect Functions:          Basis functions:        0.1000000000E-07
+ ------------------          Fit functions:          0.1000000000E-07
+
+
+
+ ===========================
+ L I N E A R   S C A L I N G
+ ===========================
+  
+
+ Cut-off radii density fit:                        0.1000000000E-09
+ Overlap cut-off criterion AO matrix elements:     0.1000000000E-07
+ Cut-offs for Coulomb potential and fitted density:0.1000000000E-09
+ Cut-off criterion for Coulomb multipole terms:    0.1000000000E-09
+ Progressive Convergence parameter:                 0.000000000    
+1
+ ***************************************************************************************************
+
+
+
+                                            ***************************
+                                            *  C O M P U T A T I O N  *
+                                            ***************************
+  
+
+ Number of elements of the density matrix on this node (used, total):       190       496
+
+
+
+ ===========================================
+ Numerical Integration : Fuzzy Cells (Becke)
+ ===========================================
+  
+ Becke grid quality: GOOD           
+  
+ Lebedev angular grid order:             min:  11 max:  31
+ Nr. of radial points:                   min:  54 max:  58
+
+ Total nr. of points:      39456
+ Nr. of blocks:              312
+ Block length:               127
+ Nr. of dummy points:        168
+
+
+ Test of Precision of the Numerical Integration Grid
+ ===================================================
+
+ Integral of the Total Core Density:                   1.99999775812567
+ Relative Error:                                      -1.121E-06
+
+
+ -------------------------------------------
+  COSMO surface
+  Area             =          153.756
+  Volume           =          172.683
+  Number of Points =          412
+ -------------------------------------------
+
+
+
+ ========================
+ Density Fitting (zlmFit)
+ ========================
+  
+ ZlmFit Fit Quality: NORMAL         
+  
+ Max L-expansion:                        min:   5 max:   6
+ Nr. of radial interpolation points:     min:  36 max:  42
+
+
+
+ =====
+ S C F  ***  ScaSCF  ***
+ =====
+  
+ Initial density matrix is calculated from restart orbitals
+
+ CYCLE    1
+  ***********************************************************
+  ** : orbital data taken from :GASPHASE.t21
+  ***********************************************************
+ SCF Error: norm([F,P])=      0.058506132417, max([F,P])=      0.028933179690
+ orbitals (Q,E):
+ ---------------
+ A1 :1...12          ( 2.00    -0.9298)  ( 2.00    -0.3424)  ( 0.00    -0.0245)  ( 0.00     0.2171)
+                     ( 0.00     0.3340)  ( 0.00     0.4609)  ( 0.00     0.8568)  ( 0.00     1.2241)
+                     ( 0.00     1.7902)  ( 0.00     1.8328)  ( 0.00     2.5161)  ( 0.00     4.8991)
+ A2 :1...2           ( 0.00     0.5427)  ( 0.00     1.6156)
+ B1 :1...5           ( 2.00    -0.2631)  ( 0.00     0.3714)  ( 0.00     0.6665)  ( 0.00     1.6198)
+                     ( 0.00     3.9325)
+ B2 :1...9           ( 2.00    -0.4811)  ( 0.00     0.0471)  ( 0.00     0.2266)  ( 0.00     0.5139)
+                     ( 0.00     1.0341)  ( 0.00     1.1927)  ( 0.00     2.5037)  ( 0.00     2.6886)
+                     ( 0.00     5.5925)
+ Total Density=      9.99999405979385
+ Sum of C =   0.111944E+04
+
+ COSMO charges converged: Iteration #   19 Conv  3.070506E-07
+ The total surface charge :      0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.007728
+
+ Solvation energy (screening term,uncorrected) =     -4.849559 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.00771401    0.05444961   -0.06990614
+ esol   -0.00774252
+
+ CYCLE    2
+  SDIIS (wt  0.000):  0.6411  0.3589
+ A-DIIS (wt  1.000):  0.6539  0.3461
+  DIIS coefficients:  0.6539  0.3461
+ SCF Error: norm([F,P])=      0.099985693656, max([F,P])=      0.057205866584
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9366)  ( 2.00    -0.3541)  ( 0.00    -0.0212)
+ A2 :1...1           ( 0.00     0.5458)
+ B1 :1...2           ( 2.00    -0.2742)  ( 0.00     0.3645)
+ B2 :1...2           ( 2.00    -0.4854)  ( 0.00     0.0513)
+ Total Density=      9.99999422395583
+ Sum of C =   0.111933E+04
+
+ COSMO charges converged: Iteration #   17 Conv  2.196894E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.009751
+
+ Solvation energy (screening term,uncorrected) =     -6.118831 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.00973308    0.05836662   -0.07786857
+ esol   -0.00976888
+
+ CYCLE    3
+  SDIIS (wt  0.000):  0.4565  0.1631  0.3804
+ A-DIIS (wt  1.000):  0.3448  0.0000  0.6552
+  DIIS coefficients:  0.3448  0.0000  0.6552
+ SCF Error: norm([F,P])=      0.040825560200, max([F,P])=      0.014327215181
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9293)  ( 2.00    -0.3498)  ( 0.00    -0.0157)
+ A2 :1...1           ( 0.00     0.5509)
+ B1 :1...2           ( 2.00    -0.2695)  ( 0.00     0.3658)
+ B2 :1...2           ( 2.00    -0.4786)  ( 0.00     0.0584)
+ Total Density=      9.99999420858476
+ Sum of C =   0.111917E+04
+
+ COSMO charges converged: Iteration #   17 Conv  2.013230E-07
+ The total surface charge :      0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.010510
+
+ Solvation energy (screening term,uncorrected) =     -6.595264 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01048978    0.05904783   -0.08006827
+ esol   -0.01053067
+
+ CYCLE    4
+  SDIIS (wt  0.806): -0.4385  0.2855  1.1530
+ A-DIIS (wt  0.194):  0.0000  0.0000  1.0000
+  DIIS coefficients: -0.3534  0.2301  1.1233
+ SCF Error: norm([F,P])=      0.036043500015, max([F,P])=      0.020215203732
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9352)  ( 2.00    -0.3571)  ( 0.00    -0.0123)
+ A2 :1...1           ( 0.00     0.5531)
+ B1 :1...2           ( 2.00    -0.2776)  ( 0.00     0.3594)
+ B2 :1...2           ( 2.00    -0.4824)  ( 0.00     0.0638)
+ Total Density=      9.99999429349839
+ Sum of C =   0.111907E+04
+
+ COSMO charges converged: Iteration #   16 Conv  2.209714E-07
+ The total surface charge :      0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012131
+
+ Solvation energy (screening term,uncorrected) =     -7.612382 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01210815    0.06176849   -0.08603069
+ esol   -0.01215406
+
+ CYCLE    5
+  SDIIS (wt  0.952):  0.0574 -0.1966  0.1959  0.9433
+ A-DIIS (wt  0.048):  0.0000  0.0000  0.0000  1.0000
+  DIIS coefficients:  0.0547 -0.1872  0.1866  0.9460
+ SCF Error: norm([F,P])=      0.013739217146, max([F,P])=      0.005735973676
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9332)  ( 2.00    -0.3555)  ( 0.00    -0.0116)
+ A2 :1...1           ( 0.00     0.5536)
+ B1 :1...2           ( 2.00    -0.2757)  ( 0.00     0.3603)
+ B2 :1...2           ( 2.00    -0.4810)  ( 0.00     0.0646)
+ Total Density=      9.99999427055986
+ Sum of C =   0.111906E+04
+
+ COSMO charges converged: Iteration #   13 Conv  7.829796E-07
+ The total surface charge :      0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012017
+
+ Solvation energy (screening term,uncorrected) =     -7.541014 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01199433    0.06146278   -0.08549752
+ esol   -0.01204042
+
+ CYCLE    6
+  SDIIS (wt  1.000):  0.0134 -0.0093 -0.0279  0.1208  0.9031
+  DIIS coefficients:  0.0134 -0.0093 -0.0279  0.1208  0.9031
+ SCF Error: norm([F,P])=      0.001606983388, max([F,P])=      0.000650300234
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9334)  ( 2.00    -0.3556)  ( 0.00    -0.0117)
+ A2 :1...1           ( 0.00     0.5536)
+ B1 :1...2           ( 2.00    -0.2759)  ( 0.00     0.3601)
+ B2 :1...2           ( 2.00    -0.4811)  ( 0.00     0.0646)
+ Total Density=      9.99999427281224
+ Sum of C =   0.111906E+04
+
+ COSMO charges converged: Iteration #   14 Conv  1.728011E-07
+ The total surface charge :      0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012032
+
+ Solvation energy (screening term,uncorrected) =     -7.550485 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01200942    0.06150570   -0.08557063
+ esol   -0.01205550
+
+ CYCLE    7
+  SDIIS (wt  1.000):  0.0004 -0.0002 -0.0007  0.0025  0.0277  0.9705
+  DIIS coefficients:  0.0004 -0.0002 -0.0007  0.0025  0.0277  0.9705
+ SCF Error: norm([F,P])=      0.000018630957, max([F,P])=      0.000008410527
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9334)  ( 2.00    -0.3556)  ( 0.00    -0.0117)
+ A2 :1...1           ( 0.00     0.5536)
+ B1 :1...2           ( 2.00    -0.2759)  ( 0.00     0.3601)
+ B2 :1...2           ( 2.00    -0.4811)  ( 0.00     0.0646)
+ Total Density=      9.99999427277973
+ Sum of C =   0.111906E+04
+
+ COSMO charges converged: Iteration #   14 Conv  4.464753E-07
+ The total surface charge :      0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012032
+
+ Solvation energy (screening term,uncorrected) =     -7.550321 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01200916    0.06150501   -0.08556941
+ esol   -0.01205524
+
+ CYCLE    8
+  SDIIS (wt  1.000): -0.0000  0.0000 -0.0000  0.0000  0.0004  0.0349  0.9647
+  DIIS coefficients: -0.0000  0.0000 -0.0000  0.0000  0.0004  0.0349  0.9647
+ SCF Error: norm([F,P])=      0.000001398772, max([F,P])=      0.000000567865
+ orbitals (Q,E):
+ ---------------
+ A1 :1...3           ( 2.00    -0.9334)  ( 2.00    -0.3556)  ( 0.00    -0.0117)
+ A2 :1...1           ( 0.00     0.5536)
+ B1 :1...2           ( 2.00    -0.2759)  ( 0.00     0.3601)
+ B2 :1...2           ( 2.00    -0.4811)  ( 0.00     0.0646)
+
+ SCF CONVERGED
+ Total Density=      9.99999427278109
+ Sum of C =   0.111906E+04
+
+ COSMO charges converged: Iteration #   14 Conv  4.887066E-07
+ The total surface charge :      0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012032
+
+ Solvation energy (screening term,uncorrected) =     -7.550326 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01200917    0.06150503   -0.08556945
+ esol last cycle   -0.01205525
+
+ CYCLE    9
+1
+ ***************************************************************************************************
+
+
+
+                                                *******************
+                                                *  R E S U L T S  *
+                                                *******************
+  
+ *** Setting up for NEW gradients in Focky
+ *** Using FIT density in Focky
+
+ Scaled ZORA Orbital Energies, per Irrep and Spin:
+ =================================================
+                        Occup              E (au)              E (eV)       Diff (eV) with prev. cycle
+                        -----      --------------------        ------       --------------------------
+ A1
+               1        2.000     -0.93339793916731E+00       -25.399               4.01E-07
+               2        2.000     -0.35562959273573E+00        -9.677               3.68E-07
+               3        0.000     -0.11661514754224E-01        -0.317
+               4        0.000      0.22895794486438E+00         6.230
+               5        0.000      0.31547556780712E+00         8.585
+               6        0.000      0.46545550155541E+00        12.666
+               7        0.000      0.85162351550299E+00        23.174
+               8        0.000      0.12342029668694E+01        33.584
+               9        0.000      0.17921815296242E+01        48.768
+              10        0.000      0.18323442014761E+01        49.861
+              11        0.000      0.24977611918397E+01        67.968
+              12        0.000      0.48940416829428E+01       133.174
+ A2
+               1        0.000      0.55357529659051E+00        15.064
+               2        0.000      0.16085500762805E+01        43.771
+ B1
+               1        2.000     -0.27588995176690E+00        -7.507               3.67E-07
+               2        0.000      0.36014732795295E+00         9.800
+               3        0.000      0.66045077728884E+00        17.972
+               4        0.000      0.16140900152152E+01        43.922
+               5        0.000      0.39190208272949E+01       106.642
+ B2
+               1        2.000     -0.48110603117186E+00       -13.092               3.32E-07
+               2        0.000      0.64561471055663E-01         1.757
+               3        0.000      0.23205467844123E+00         6.315
+               4        0.000      0.50480209658744E+00        13.736
+               5        0.000      0.10478135719872E+01        28.512
+               6        0.000      0.12035029222568E+01        32.749
+               7        0.000      0.25018477452553E+01        68.079
+               8        0.000      0.26933293645530E+01        73.289
+               9        0.000      0.55876563822855E+01       152.048
+  
+ HOMO :        1 B1               -0.27588995176690E+00
+ LUMO :        3 A1               -0.11661514754224E-01
+  
+
+
+ Orbital Energies, all Irreps
+ ========================================
+
+ Irrep        no.  (spin)   Occup              E (au)                E (eV)
+ ---------------------------------------------------------------------------
+ A1            1             2.00       -0.93339793916731E+00       -25.3991
+ B2            1             2.00       -0.48110603117186E+00       -13.0916
+ A1            2             2.00       -0.35562959273573E+00        -9.6772
+ B1            1             2.00       -0.27588995176690E+00        -7.5073
+ A1            3             0.00       -0.11661514754224E-01        -0.3173
+ B2            2             0.00        0.64561471055663E-01         1.7568
+ A1            4             0.00        0.22895794486438E+00         6.2303
+ B2            3             0.00        0.23205467844123E+00         6.3145
+ A1            5             0.00        0.31547556780712E+00         8.5845
+ B1            2             0.00        0.36014732795295E+00         9.8001
+ A1            6             0.00        0.46545550155541E+00        12.6657
+ B2            4             0.00        0.50480209658744E+00        13.7364
+ A2            1             0.00        0.55357529659051E+00        15.0636
+ B1            3             0.00        0.66045077728884E+00        17.9718
+ A1            7             0.00        0.85162351550299E+00        23.1739
+ B2            5             0.00        0.10478135719872E+01        28.5125
+ B2            6             0.00        0.12035029222568E+01        32.7490
+ A1            8             0.00        0.12342029668694E+01        33.5844
+ A2            2             0.00        0.16085500762805E+01        43.7709
+ B1            4             0.00        0.16140900152152E+01        43.9216
+ A1            9             0.00        0.17921815296242E+01        48.7677
+ A1           10             0.00        0.18323442014761E+01        49.8606
+ A1           11             0.00        0.24977611918397E+01        67.9675
+ B2            7             0.00        0.25018477452553E+01        68.0787
+ B2            8             0.00        0.26933293645530E+01        73.2892
+ B1            5             0.00        0.39190208272949E+01       106.6420
+ A1           12             0.00        0.48940416829428E+01       133.1737
+ B2            9             0.00        0.55876563822855E+01       152.0479
+ A1           13             0.00        0.34492722067591E+02       938.5947
+ Total Density=      9.99999427278105
+ Sum of C =   0.111906E+04
+
+ COSMO charges converged: Iteration #   14 Conv  4.951867E-07
+ The total surface charge :     -0.00000000
+ cosmo_calcen: solen (Hartrees) =   -0.012032
+
+ Solvation energy (screening term,uncorrected) =     -7.550326 kcal/mol
+
+ Solvation energy (dispersion and cavitation terms) =      0.000000 kcal/mol
+ Solvation Energy Contributions (Hartrees)
+          esola         esolb         esolc
+     0.01200917    0.06150503   -0.08556945
+ esol last cycle   -0.01205525
+
+
+ Scaled ZORA Orbital Energies of the Core Orbitals:
+ ==================================================
+
+ (Note that the atoms are grouped by atomtype, see the labels, and may hence NOT be in input order)
+
+ AtomType  Orbital  Atom                   E (au)                        E (eV)
+ --------  -------  ----           --------------------        ----------------
+ O           1S        1          -0.18808100820496E+02                -511.794
+
+
+ Fit test: (difference of exact and fit density, squared integrated, result summed over spins)
+         Sum-of-Fragments:                             0.00000000001107
+         Orthogonalized Fragments:                     0.00002440062317
+         SCF:                                          0.00010170684873
+
+
+
+ ==========================
+ Electron Density at Nuclei
+ ==========================
+  
+ The electron density is calculated at points on a small sphere around the center of a nucleus.
+ The printed electron density is the average electron density on these points.
+ The radius of the sphere is the printed approximate finite nuclear radius.
+ Note: ZORA-4 density is used, which includes small component density
+
+         Atom        Nuclear Radius (Angstrom)             Electron Density (a.u.)
+         ----        -------------------------             -----------------------
+     1)   O                 0.0000345546                              315.29451
+     2)   H                 0.0000181514                                0.47472
+     3)   H                 0.0000181514                                0.47472
+
+
+
+ =======================================
+ M U L L I K E N   P O P U L A T I O N S
+ =======================================
+  
+ The survey below gives for each atom:
+ a) the total charge (Z minus electrons)
+ b) the net spin polarization (nr of electrons spin-A minus spin-B)
+ c) for each spin the atomic electron valence density (integrated) per L-value.
+
+ Atom              Charge    Spin density          S         P         D         F
+ ----              ------    ------------       ------    ------    ------    ------
+ 1 O              -0.7645                       1.8658    4.8649    0.0338    0.0000
+ 2 H               0.3823                       0.5355    0.0823    0.0000    0.0000
+ 3 H               0.3823                       0.5355    0.0823    0.0000    0.0000
+
+ Populations of individual BAS functions
+ ----------------------------------------
+ 1 O            0.0005  0.9400  0.9412 -0.0158  0.6017  0.1941  0.4997  0.9738  0.8767  0.8811
+                0.3299  0.2329  0.2750 -0.0204  0.0000  0.0028  0.0237  0.0216  0.0061
+ 2 H            0.0049  0.0910  0.4396  0.0459  0.0048  0.0316
+ 3 H            0.0049  0.0910  0.4396  0.0459  0.0048  0.0316
+
+ Gross Charges per Atom (Z minus electrons)
+ ==========================================
+            -0.7645    0.3823    0.3823
+ Net Total:  0.00000000
+
+
+ Atom-Atom Population Matrix (off-diagonal elements not doubled)
+ ===============================================================
+
+     1 :     6.0789
+     2 :     0.3428    0.3233
+     3 :     0.3428   -0.0483    0.3233
+
+
+
+ =================================================
+ H I R S H F E L D   C H A R G E   A N A L Y S I S
+ =================================================
+  
+ For each fragment: the (numerical) integral of rho(scf) * rho(fragment)/rho(sum-of-fragments)
+ (nuclear charges are included, electrons are counted negative)
+
+ The fragments and their ordering are defined in the early G E O M E T R Y output section.
+ If you use single-atom fragments, this usually implies that all atoms of the same
+ chemical type are grouped together. This may not be the order in which you listed them
+ in the input file!
+
+    1  O                        -0.3310
+    2  H                         0.1655
+    3  H                         0.1655
+
+ Sum of these charges (accuracy NumInt/Tails) =           0.00000573
+
+
+
+ =============================
+ V O R O N O I   C H A R G E S
+ =============================
+  
+ For each atom: the (numerical) integral of the total electronic charge density in its Voronoi cell,
+ i.e. the region of space that is closer to that atom than to any other atom.
+ (cf. Wigner-Seitz cells in crystals)
+
+ Within the Voronoi cell the subintegrals over the atomic sphere and the remaining part are evaluated
+ separately to give the numbers of electrons (negative charge) in these regions.
+ The net total charge in the cell (including the nuclear charge) is also given.
+
+ Values are provided for
+    a) the Initial (sum-of-fragments) density
+    b) the Orthogonalized-Fragments density
+    c) the SCF density
+    d) the Voronoi Deformation Density (VDD): the difference SCF-Initial for the complete atomic cell
+
+
+  Atom                Initial                    OrthFrag                   SCF
+             Sphere RestCell NetTotal   Sphere RestCell NetTotal   Sphere RestCell NetTotal      VDD
+ -----       ------------------------   ------------------------   ------------------------    -----
+    1 O      -2.816   -4.215    0.969   -2.958   -4.285    0.757   -2.837   -4.518    0.646   -0.324
+    2 H      -0.098   -1.386   -0.485   -0.101   -1.278   -0.378   -0.123   -1.200   -0.323    0.162
+    3 H      -0.098   -1.386   -0.485   -0.101   -1.278   -0.378   -0.123   -1.200   -0.323    0.162
+ ---------------------------------------------------------------------------------------------------
+ Total NetCharge:               0.000                      0.000                      0.000    0.000
+ (accuracy NumInt/Tails)
+
+ Remark: the 'NetTotal' Voronoi charges often do not match the Mulliken and/or Hirshfeld charges very
+ well. This is caused by the fact that chemically different atoms are not treated in accordance with
+ their relative sizes. (Voronoi cells are defined by boundary planes halfway between the atoms.)
+ However, the CHANGES in charge, comparing 'Initial' to 'SCF' for instance, do give a fair indication
+ of the flow of charge caused by the relaxation from sum-of-fragments to self-consistency.
+
+ Warning: the absolute accuracy of the VDD charges obtained using the Fuzzy Cells (Becke) integration
+ scheme is much poorer than the one obtained with an 'equivalent' Voronoi integration grid. 
+
+
+
+ =================================================================
+ M U L T I P O L E   D E R I V E D   C H A R G E   A N A L Y S I S
+ =================================================================
+
+ This charge analysis uses the atomic multipoles (obtained from the fitted density) up to some level X,
+ and reconstructs these multipoles exactly (up to level X) by distributing charges over all atoms.
+ This is achieved by using Lagrange multipliers and a weight function to keep the multipoles local.
+
+ Dummy atoms can be included (by setting INCDUM in MDC-block to 1) to obtain a fractional charge.
+ This is generally useful and necessary only for small symmetrical molecules, when there are not
+ enough degrees of freedom to reconstruct the multipoles.
+
+ Since the atomic multipoles are reconstructed up to level X,
+ the molecular multipoles are represented also up to level X.
+ The recommended level is to reconstruct up to quadrupole : -> MDC-q charges.
+
+ See: M. Swart, P.Th. van Duijnen, J.G. Snijders, J.Comput.Chem., (2001), p. 79-88.
+
+ ------------------------------------------------------------- 
+ Atomic electronic multipole moments from SCF equations (a.u.)
+ ------------------------------------------------------------- 
+
+   atom        charge        dip-x     dip-y     dip-z      quad-xx   quad-xy   quad-xz   quad-yy   quad-yz   quad-zz
+ --------------------------------------------------------------------------------------------------------------------
+    1 O     -0.234691     0.000000  0.000000  0.489835    -1.026443  0.000000  0.000000  0.914331  0.000000  0.112113
+    2 H      0.117346     0.000000  0.089096  0.057974    -0.164766 -0.000000 -0.000000  0.135875  0.064444  0.028891
+    3 H      0.117346     0.000000 -0.089096  0.057974    -0.164766  0.000000 -0.000000  0.135875 -0.064444  0.028891
+
+ --------------------------------------- 
+ Multipole derived atomic charges (a.u.)
+ --------------------------------------- 
+
+ The MDC-m charges are just the Monopole terms in the multipole expansion, while for the MDC-d charges
+ also the Dipoles are reconstructed. The usually preferred charges are the MDC-q charges.
+ These reconstruct the Monopoles, Dipoles and Quadrupoles (both atomic AND molecular).
+
+        Atom    Level:     MDC-m        MDC-d        MDC-q
+ ---------------------------------------------------------
+     1     O           -0.234691    -0.762520    -0.788077
+     2     H            0.117346     0.381260     0.394039
+     3     H            0.117346     0.381260     0.394039
+
+ ------------------------------------------------ 
+ Average absolute deviations in atomic multipoles
+ ------------------------------------------------ 
+
+ Stated here are the average differences between the atomic multipoles
+ and the reconstructed atomic multipoles (from the distributed charges).
+ If these values are not zero, this means there are not enough degrees of freedom,
+ to be able to reconstruct the atomic multipoles. (This usually happens only
+ for small and/or highly symmetric molecules). If this is the case, one could add
+ dummy atoms as extra point charges (and setting INCDUM in MDC-block to 1).
+
+ Level:                                 MDC-d        MDC-q
+ ---------------------------------------------------------
+ Charge   (a.u.)                       0.0000       0.0000
+ Dipole   (Debye)                      0.0000       0.1652
+ Quad.    (a.u.)                       0.1123       0.0331
+
+ --------------------------------------- 
+ Represented molecular multipole moments
+ --------------------------------------- 
+
+ Given here are the Molecular multipole moments from the atomic charges, and from the Fit Density.
+ Note that the atomic charges represent the latter, NOT the ones from the Exact density.
+
+            Q (a.u.)             Dipole moment (Debye)                                          Quadrupole moment (a.u.)
+                                 x         y         z              xx        xy        xz        yy        yz        zz
+------------------------------------------------------------------------------------------------------------------------
+MDC-m        -0.0000        0.0000   -0.0000    0.6846         -0.2877    0.0000    0.0000    0.4472   -0.0000   -0.1595
+MDC-d        -0.0000        0.0000   -0.0000    2.2244         -0.9346    0.0000    0.0000    1.4529   -0.0000   -0.5183
+MDC-q        -0.0000        0.0000   -0.0000    2.2989         -0.9660    0.0000    0.0000    1.5016   -0.0000   -0.5356
+ 
+Fit.Dens.    -0.0000        0.0000   -0.0000    2.2244         -1.7826   -0.0000    0.0000    2.2666   -0.0000   -0.4840
+
+
+
+ =============
+ Dipole Moment  ***  (Debye)  ***
+ =============
+  
+ Vector   :         0.00000000      0.00000000      2.22514603
+ Magnitude:         2.22514603
+
+ This molecular dipole moment is calculated with analytic integration
+
+
+
+ =========================================
+ Quadrupole Moment (Buckingham convention)  ***  (a.u.)  ***
+ =========================================
+  
+      quad-xx        quad-xy        quad-xz        quad-yy        quad-yz        quad-zz
+     -1.78398152     0.00000000     0.00000000     2.26803606     0.00000000    -0.48405454
+
+ This molecular quadrupole moment is calculated with analytic integration
+1
+
+
+
+ ===========================
+ B O N D I N G   E N E R G Y  ***  (decomposition)  ***
+ ===========================
+  
+*** IMPORTANT NOTE ***
+
+The bond energy is computed as an energy difference between molecule and
+fragments. In particular when the fragments are single atoms, they are usually
+computed as SPHERICALLY SYMMETRIC and SPIN-RESTRICTED. Obviously, this usually
+does NOT represent the true atomic groundstate.
+
+To obtain the 'real' bond energy, (atomic) correction terms must be applied
+for the true (multiplet) fragment ground state. See ref: E.J.Baerends,
+V.Branchadell, M.Sodupe, Chem.Phys.Lett.265 (1997) 481
+
+General theoretical background on the bond energy decomposition scheme used
+here (Morokuma-Ziegler) can be found in the review paper:
+F.M. Bickelhaupt and E.J. Baerends,
+"Kohn-Sham Density Functional Theory: Predicting and Understanding Chemistry"
+In: Rev. Comput. Chem.; Lipkowitz, K. B. and Boyd, D. B., Eds.;
+Wiley-VCH: New York, 2000, Vol. 15, 1-86.
+
+Symbols used in the Bickelhaupt-Baerends (BB) paper are given below to make
+the direct connection to that paper, where detailed explanations can be found
+on the meaning of the various terms.
+
+
+                                                   hartree              eV         kcal/mol           kJ/mol
+                                      --------------------     -----------       ----------      -----------
+
+Pauli Repulsion
+  Kinetic (Delta T^0):                   3.978483680543916        108.2600          2496.54         10445.51
+  Delta V^Pauli Coulomb:                -2.268305343885266        -61.7237         -1423.38         -5955.43
+  Delta V^Pauli LDA-XC:                 -0.472152515907378        -12.8479          -296.28         -1239.64
+  Delta V^Pauli GGA-Exchange:            0.024349510351108          0.6626            15.28            63.93
+  Delta V^Pauli GGA-Correlation:        -0.007480794866047         -0.2036            -4.69           -19.64
+                                      --------------------     -----------       ----------      -----------
+  Total Pauli Repulsion:                 1.254894536236332         34.1474           787.46          3294.73
+ (Total Pauli Repulsion =
+  Delta E^Pauli in BB paper)
+
+Steric Interaction
+  Pauli Repulsion (Delta E^Pauli):       1.254894536236332         34.1474           787.46          3294.73
+  Electrostatic Interaction:            -0.249328093510950         -6.7846          -156.46          -654.61
+ (Electrostatic Interaction =
+  Delta V_elstat in the BB paper)
+                                      --------------------     -----------       ----------      -----------
+  Total Steric Interaction:              1.005566442725382         27.3629           631.00          2640.11
+ (Total Steric Interaction =
+  Delta E^0 in the BB paper)
+
+Orbital Interactions
+  A1:                                   -0.656532198167940        -17.8652          -411.98         -1723.73
+  A2:                                    0.000000000000000          0.0000             0.00             0.00
+  B1:                                   -0.221847157955965         -6.0368          -139.21          -582.46
+  B2:                                   -0.641714658072620        -17.4619          -402.68         -1684.82
+                                      --------------------     -----------       ----------      -----------
+  Total Orbital Interactions:           -1.520094014196523        -41.3639          -953.87         -3991.01
+
+Alternative Decomposition Orb.Int.
+  Kinetic:                              -3.545018298365284        -96.4649         -2224.53         -9307.44
+  Coulomb:                               2.020959638366053         54.9931          1268.17          5306.03
+  XC:                                    0.003964645802708          0.1079             2.49            10.41
+                                      --------------------     -----------       ----------      -----------
+  Total Orbital Interactions:           -1.520094014196523        -41.3639          -953.87         -3991.01
+
+  Residu (E=Steric+OrbInt+Res):         -0.000013619781814         -0.0004            -0.01            -0.04
+
+
+  Solvation Energy (el):                -0.012032209366671         -0.3274            -7.55           -31.59
+
+Post-SCF Solvation Energies
+  Solvation Energy (cd):                 0.000000000000000          0.0000             0.00             0.00
+
+Total Bonding Energy:                   -0.526573400619626        -14.3288          -330.43         -1382.52
+
+
+Summary of Bonding Energy (energy terms are taken from the energy decomposition above)
+======================================================================================
+
+  Electrostatic Energy:                 -0.249328093510950         -6.7846          -156.46          -654.61
+  Kinetic Energy:                        0.433465382178631         11.7952           272.00          1138.06
+  Coulomb (Steric+OrbInt) Energy:       -0.247359325301028         -6.7310          -155.22          -649.44
+  XC Energy:                            -0.451319154619608        -12.2810          -283.21         -1184.94
+  Solvation:                            -0.012032209366671         -0.3274            -7.55           -31.59
+                                      --------------------     -----------       ----------      -----------
+  Total Bonding Energy:                 -0.526573400619626        -14.3288          -330.43         -1382.52
+
+
+Correction terms (incorporated in energies above; only for test purposes):
+
+1. Indication of fit-quality: 1st-order fit-correction used in the energy (hartree):  -0.0000172075
+2. Electrostatic (Fit correction):   0.0000000000
+
+Scaled ZORA energy correction, not included in bonding energy (hartree):           -0.0000051376
+ NOTE: This scaled ZORA energy correction should only be used to compare two calculations
+ in which the only difference in the calculation is the electron configuration.
+ Then the difference in energy of this term should be added to the difference in energy of
+ the two electron configurations.
+ This term should not be used otherwise.
+ In practice it is useful only for core excitation energy calculations.
+
+
+
+ =========================================
+ F R A G M E N T   E N E R G Y   T E R M S  ***  (summed over all fragments)  ***
+ =========================================
+  
+
+The energy terms below are (parts of) the Total Energy of the fragments from which the molecule
+ is built.
+
+Exchange and Correlation
+  Exchange LDA:                         -7.633518963201515       -207.7186         -4790.11        -20041.80
+  Exchange GGA:                         -0.912275928304036        -24.8243          -572.46         -2395.18
+  Correlation LDA:                      -0.628470454894117        -17.1016          -394.37         -1650.05
+  Correlation GGA:                       0.320103232255152          8.7105           200.87           840.43
+                                      --------------------     -----------       ----------      -----------
+  Total XC:                             -8.854162114144517       -240.9340         -5556.07        -23246.60
+1
+
+
+
+ =======================================================
+ S F O   P O P U L A T I O N S ,   M O   A N A L Y S I S
+ =======================================================
+  
+ A Mulliken population analysis is performed on (input-)selected MOs. All populations refer to SFOs.
+ BAS populations may have been printed directly after the SCF part.
+
+
+                                       === A1 ===
+
+
+ SFO contributions (%) per orbital
+ (multiplication by the orbital occupation yields the SFO Gross Populations)
+
+ Orb.:        1      2      3      4      5      6
+ occup:     2.00   2.00   0.00   0.00   0.00   0.00
+ CF+SFO     ----   ----   ----   ----   ----   ----
+ ------
+      2:   82.96  10.47   1.10   4.66   5.60  -0.88
+      3:    0.09  -0.22  -1.78  -4.90 -17.58  -7.56
+      5:    4.05  78.48   2.01  11.84  -1.60   3.95
+      6:   -0.02   0.26   0.92  -5.86  98.53  -1.74
+      8:    0.02   0.20   0.00  -0.01   0.12   2.61
+      9:    0.19   0.07   0.21   0.89  -1.15   4.28
+     10:   12.26   6.24  44.51  35.66   0.64   5.93
+     11:    0.19   2.13  48.86  49.90  -1.59   0.14
+     12:   -1.17   0.72  -0.36   2.41  -3.45   4.21
+     13:    0.96   0.20   2.91   5.27  -5.01  59.46
+     14:    0.46   1.46   1.68   0.40  25.99  30.10
+
+
+ Summation over all MOs, multiplied by occupation: Total SFO Gross Populations in this Irrep
+ ===========================================================================================
+
+     0.00    1.87   -0.00   -0.00    1.65    0.00    0.00    0.00    0.01    0.37    0.05   -0.01
+     0.02    0.04
+
+
+                                       === A2 ===
+
+
+ SFO contributions (%) per orbital
+ (multiplication by the orbital occupation yields the SFO Gross Populations)
+
+ Orb.:        1      2
+ occup:     0.00   0.00
+ CF+SFO     ----   ----
+ ------
+      1:   12.09  87.91
+      2:   87.91  12.09
+
+
+ Summation over all MOs, multiplied by occupation: Total SFO Gross Populations in this Irrep
+ ===========================================================================================
+
+     0.00    0.00
+
+
+                                       === B1 ===
+
+
+ SFO contributions (%) per orbital
+ (multiplication by the orbital occupation yields the SFO Gross Populations)
+
+ Orb.:        1      2      3      4      5
+ occup:     2.00   0.00   0.00   0.00   0.00
+ CF+SFO     ----   ----   ----   ----   ----
+ ------
+      1:   94.97   1.72   4.32  -1.02   0.01
+      2:    0.30  86.12  11.27   2.32  -0.00
+      3:    0.00   0.02  -0.01   0.14  99.85
+      4:    0.14  -0.01  18.96  80.88   0.02
+      5:    4.59  12.15  65.47  17.68   0.12
+
+
+ Summation over all MOs, multiplied by occupation: Total SFO Gross Populations in this Irrep
+ ===========================================================================================
+
+     1.90    0.01    0.00    0.00    0.09
+
+
+                                       === B2 ===
+
+
+ SFO contributions (%) per orbital
+ (multiplication by the orbital occupation yields the SFO Gross Populations)
+
+ Orb.:        1      2      3      4      5
+ occup:     2.00   0.00   0.00   0.00   0.00
+ CF+SFO     ----   ----   ----   ----   ----
+ ------
+      1:   66.00   7.59  24.75  -4.02   3.82
+      2:   -0.77 -15.78  -0.86 137.32   9.05
+      3:   -0.05   0.41  -0.81   2.21   0.32
+      4:    1.08  -0.02   1.22  -3.48  -0.52
+      5:   27.38  81.17  20.93 -56.19  -2.20
+      6:    4.63  22.08  50.81  27.88   0.10
+      7:    1.16   4.43  -2.85 -11.33  -0.66
+      8:   -0.67  -0.21   0.60  16.74  25.59
+      9:    1.24   0.33   6.21  -9.13  64.51
+
+
+ Summation over all MOs, multiplied by occupation: Total SFO Gross Populations in this Irrep
+ ===========================================================================================
+
+     1.32   -0.02   -0.00    0.02    0.55    0.09    0.02   -0.01    0.02
+
+
+
+ List of all MOs, ordered by energy, with the most significant SFO gross populations
+ ===================================================================================
+
+ Each percentage contribution in the table below corresponds to the indicated SFO.
+ In general, a SFO may be a linear combination of several Fragment Orbitals on the same,
+ or on symmetry-related Fragments. Only the first 'member' of such a combination is
+ specified here. A full definition of all SFOs is given in an earlier part of the output.
+ The numbering of the SFOs in this table does NOT include the Core Orbitals, and starts
+ from one for each symmetry representation, as in the SFO definition list earlier.
+
+       E(eV)  Occ       MO           %     SFO (first member)   E(eV)  Occ   Fragment
+ -------------------------------------------------------------------------------------
+
+     -25.401  2.00     1 A1        82.96%     1 S             -24.143  2.00     1 O
+                                   12.26%     1 S              -6.626  1.00     2 H
+                                    4.05%     1 P:z            -9.205  1.33     1 O
+                                   -1.17%     3 S              41.232  0.00     2 H
+     -13.092  2.00     1 B2        66.00%     1 P:y            -9.205  1.33     1 O
+                                   27.38%     1 S              -6.626  1.00     2 H
+                                    4.63%     2 S               2.536  0.00     2 H
+                                    1.24%     1 P:z            10.872  0.00     2 H
+                                    1.16%     3 S              41.232  0.00     2 H
+                                    1.08%     1 D:yz           28.863  0.00     1 O
+      -9.678  2.00     2 A1        78.48%     1 P:z            -9.205  1.33     1 O
+                                   10.47%     1 S             -24.143  2.00     1 O
+                                    6.24%     1 S              -6.626  1.00     2 H
+                                    2.13%     2 S               2.536  0.00     2 H
+                                    1.46%     1 P:z            10.872  0.00     2 H
+      -7.508  2.00     1 B1        94.97%     1 P:x            -9.205  1.33     1 O
+                                    4.59%     1 P:x            10.872  0.00     2 H
+      -0.317  0.00     3 A1        48.86%     2 S               2.536  0.00     2 H
+                                   44.51%     1 S              -6.626  1.00     2 H
+                                    2.91%     1 P:y            10.872  0.00     2 H
+                                    2.01%     1 P:z            -9.205  1.33     1 O
+                                   -1.78%     2 S              24.446  0.00     1 O
+                                    1.68%     1 P:z            10.872  0.00     2 H
+                                    1.10%     1 S             -24.143  2.00     1 O
+       1.757  0.00     2 B2        81.17%     1 S              -6.626  1.00     2 H
+                                   22.08%     2 S               2.536  0.00     2 H
+                                  -15.78%     2 P:y             9.644  0.00     1 O
+                                    7.59%     1 P:y            -9.205  1.33     1 O
+                                    4.43%     3 S              41.232  0.00     2 H
+
+
+
+ =======================================================================
+ Electrostatic potential at the Nuclei due to electrons and other nuclei
+ =======================================================================
+  
+         Atom                  Potential
+         ----                  ---------
+     1)   O                  22.33089450
+     2)   H                   0.97558237
+     3)   H                   0.97558237
+ 
+ 
+ ========================
+ No memory problems found
+ ========================
+ 
+ Maximum number of active allocate calls:         717
+ 
+ *******************************************************************************
+
+                             A D F   E X I T
+ NORMAL TERMINATION
+
+
+
+ =================
+ Timing Statistics
+ =================
+  
+ Total Used :                     CPU=        3.32      System=        0.24     Elapsed=        3.87
+
+ Calls  Section                     ( Mean, Percentage )
+ ---------------------------------------------------------------------------------------------------
+     3  ><      ................      0.00    0.03             0.00    0.00             0.00    0.03
+     1  INIT    ................      0.54   16.31             0.03   14.58             0.59   15.34
+     1  GEOMET  ................      0.06    1.69             0.02    8.31             0.09    2.36
+     1  FRAGM   ................      0.01    0.31             0.01    3.08             0.04    0.97
+     1  INPUTA  ................      0.00    0.01             0.00    0.03             0.00    0.01
+     1  ATDEN   ................      0.00    0.14             0.00    1.73             0.01    0.23
+     1  MAINSY  ................      0.03    0.80             0.01    3.24             0.04    0.92
+     1  SYMFIT  ................      0.00    0.03             0.00    0.08             0.00    0.03
+     1  CORORT  ................      0.08    2.45             0.00    0.00             0.08    2.11
+     1  SYMORB  ................      0.00    0.13             0.00    0.00             0.00    0.11
+     1  CLSMAT  ................      0.01    0.25             0.00    0.00             0.01    0.25
+     1  ORTHON  ................      0.00    0.08             0.00    1.51             0.01    0.19
+     1  GENPT   ................      0.08    2.33             0.01    3.09             0.09    2.27
+     1  PTBAS   ................      0.02    0.57             0.00    0.20             0.02    0.54
+     9  FOCKY   ................      0.22   60.50             0.01   51.84             0.25   59.23
+     9  FOCKTR  ................      0.00    0.32             0.00    0.59             0.00    0.31
+     9  SDIIS   ................      0.00    0.87             0.00    0.81             0.00    0.94
+     1  COREPS  ................      0.24    7.31             0.01    6.24             0.28    7.33
+     1  TOTEN   ................      0.13    4.01             0.00    0.00             0.17    4.32
+     1  POPAN   ................      0.00    0.01             0.00    1.51             0.02    0.47
+     1  DEBYE   ................      0.00    0.04             0.00    0.05             0.00    0.03
+     1  INPUTE  ................      0.00    0.02             0.00    0.03             0.00    0.07
+     1  SYMORE  ................      0.00    0.04             0.00    0.05             0.00    0.04
+     1  METS    ................      0.00    0.03             0.00    0.03             0.00    0.02
+     1  CETS    ................      0.01    0.19             0.00    0.00             0.01    0.16
+     1  ELNRGY  ................      0.00    0.09             0.00    0.00             0.00    0.08
+     1  POPUL   ................      0.01    0.41             0.00    0.47             0.02    0.41
+     1  EXIT PROCEDURE .........      0.03    1.03             0.01    2.55             0.05    1.23
+
+
+ Currently Open Files (EXIT00)
+ ====================
+
+ Unit    Access Format  Status   Type       Ident (file)
+ -------------------------------------------------------
+   3      SEQ    FORM   TRANSP  NORMAL      LOGFILE
+                                          ( logfile )
+
+
+ Buffered I/O statistics
+ =======================
+ Memory available:                     67108864
+ Number of records fitting in memory:     16131
+ Input :   3.6% of                        37673  *4k bytes
+ Output:  18.3% of                         1783  *4k bytes
+ Records from serial files evicted:           0
+                    others evicted:           0
+ Hash table lookups:      99516 with          0 conflicts (  0.00%)
