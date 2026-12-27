@@ -87,7 +87,7 @@ glycine-zwitterion-wannier-stark-dynamics/
 
 The full-length BLYP-D2 CPMD trajectories (`74 ps` and `58.99 ps` production windows), Maximally Localized Wannier Function center trajectories (`ion_cen.xyz`), and `10 ps` GFN2-xTB nanodroplet trajectory (`xtb.trj`) are archived on Zenodo:
 
-- **Zenodo Dataset DOI:** `https://doi.org`
+- **Zenodo Dataset DOI:** [https://doi.org](https://doi.org)
 
 ---
 
