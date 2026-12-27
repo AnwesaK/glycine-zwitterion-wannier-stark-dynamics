@@ -1,7 +1,7 @@
 # Electrostatic Locking versus Hydrophobic Pauli Decoupling: *Ab Initio* Wannier Stark Fields and Vibrational Spectral Diffusion in Aqueous Zwitterionic Glycine
 
-[![License: MIT](https://shields.io)](LICENSE)
-[![DOI](https://zenodo.org)](https://doi.org)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25681374.svg)](https://doi.org/10.5281/zenodo.25681374)
 
 Fortran and Python analysis codes, quantum-chemical inputs/outputs, processed time-correlation datasets, and figure-generation scripts accompanying the manuscript:
 
@@ -87,7 +87,7 @@ glycine-zwitterion-wannier-stark-dynamics/
 
 The full-length BLYP-D2 CPMD trajectories (`74 ps` and `58.99 ps` production windows), Maximally Localized Wannier Function center trajectories (`ion_cen.xyz`), and `10 ps` GFN2-xTB nanodroplet trajectory (`xtb.trj`) are archived on Zenodo:
 
-- **Zenodo Dataset DOI:** [https://doi.org](https://doi.org)
+- **Zenodo Dataset DOI:** [https://doi.org/10.5281/zenodo.25681374](https://doi.org/10.5281/zenodo.25681374)
 
 ---
 
@@ -132,6 +132,6 @@ If you use the codes, processed correlation datasets, or raw trajectories from t
   year      = {2026},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.25681374},
-  url       = {https://doi.org}
+  url       = {https://doi.org/10.5281/zenodo.25681374}
 }
 ```
