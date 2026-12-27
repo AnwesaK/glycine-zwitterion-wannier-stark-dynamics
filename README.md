@@ -110,3 +110,28 @@ The full-length BLYP-D2 CPMD trajectories (`74 ps` and `58.99 ps` production win
 ## Acknowledgments
 
 This work was supported in part by the Department of Science and Technology (DST), Government of India, and the Laboratory Directed Research and Development (LDRD) program (Grant No. `20170046DR`) at Los Alamos National Laboratory.
+
+---
+
+## Citation
+
+If you use the codes, processed correlation datasets, or raw trajectories from this repository in your research, please cite both the accompanying manuscript and the archived Zenodo dataset:
+
+```bibtex
+@article{Karmakar2026_GlycineWannierStark,
+  author  = {Karmakar, Anwesa},
+  title   = {Electrostatic Locking versus Hydrophobic Pauli Decoupling: Ab Initio Wannier Stark Fields and Vibrational Spectral Diffusion in Aqueous Zwitterionic Glycine},
+  journal = {The Journal of Physical Chemistry B},
+  year    = {2026},
+  note    = {Submitted}
+}
+
+@dataset{Karmakar2026_GlycineZenodo,
+  author    = {Karmakar, Anwesa},
+  title     = {Ab Initio CPMD Trajectories, Maximally Localized Wannier Function Centers, and GFN2-xTB Droplet Trajectories for Aqueous Zwitterionic Glycine},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.XXXXXXX},
+  url       = {https://doi.org}
+}
+```
